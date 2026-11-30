@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       ...articleMetadata(post),
       title: "Kitchen Cabinet Costs: Installation Guide | Tubro",
-      description: "Learn what shapes kitchen cabinet costs, including cabinet type, layout, materials, and installation. Prepare for a clear Tubro remodeling estimate in Washington.",
+      description: "Explore average cost for kitchen cabinets by type, layout, material, and installation. Use this guide to plan your Washington remodel and request an estimate.",
     };
   }
   if (legacySlug === "how-much-does-it-cost-to-replace-kitchen-cabinets") {
