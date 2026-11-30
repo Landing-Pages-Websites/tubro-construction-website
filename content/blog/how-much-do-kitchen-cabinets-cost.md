@@ -1,10 +1,10 @@
 ---
 id: "item_xkpmvwb851x46jmwa6jyr01f6m"
 slug: "how-much-do-kitchen-cabinets-cost"
-title: "Kitchen Cabinet Costs: Installation Guide | Tubro"
+title: "How Much Do Kitchen Cabinets Cost?"
 date: "2025-01-20T16:02:25"
 dateModified: "2026-03-20T07:19:08"
-description: "Learn what shapes kitchen cabinet costs, including cabinet type, layout, materials, and installation. Prepare for a clear Tubro remodeling estimate in Washington."
+description: "What drives kitchen cabinet cost, including stock, semi-custom, and custom options, materials, and installation."
 category: "Remodeling journal"
 image: "/images/blog/legacy-9727b18ec11982ec.webp"
 imageAlt: "How Much Do Kitchen Cabinets Cost?"

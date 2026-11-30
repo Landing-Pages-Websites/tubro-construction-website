@@ -16,6 +16,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { legacySlug } = await params;
   const post = rootPosts.find((item) => item.slug === legacySlug);
   if (!post) notFound();
+  if (legacySlug === "how-much-do-kitchen-cabinets-cost") {
+    return {
+      ...articleMetadata(post),
+      title: "Kitchen Cabinet Costs: Installation Guide | Tubro",
+      description: "Learn what shapes kitchen cabinet costs, including cabinet type, layout, materials, and installation. Prepare for a clear Tubro remodeling estimate in Washington.",
+    };
+  }
   if (legacySlug === "how-much-does-it-cost-to-replace-kitchen-cabinets") {
     return {
       ...articleMetadata(post),
