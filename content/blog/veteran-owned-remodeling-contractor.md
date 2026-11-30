@@ -65,7 +65,7 @@ Keeping the offer specific protects everyone from confusion. Tubro's stated offe
 
 For military-connected homeowners in Pierce County, a remodeling project may happen alongside a move, a new assignment, family changes, or a demanding work schedule. That makes predictable communication and organized decisions particularly valuable. You may need a contractor who can explain the next step clearly, document selections, and give you a reliable point of contact when questions arise.
 
-Tubro Construction works with homeowners in Pierce County and across Western Washington. The company can discuss kitchen and bathroom remodeling, broader home renovations, painting, additions, general contracting, custom homes, and other construction needs. The right service depends on the home, the desired result, and the work required to get there.
+Tubro Construction works with homeowners in King and Pierce Counties in Western Washington. The company can discuss kitchen and bathroom remodeling, broader home renovations, painting, additions, general contracting, custom homes, and other construction needs. The right service depends on the home, the desired result, and the work required to get there.
 
 If you are comparing companies near Joint Base Lewis-McChord or elsewhere in Pierce County, keep the evaluation practical. Ask whether the contractor works in your area, how site visits are handled, who manages subcontractors, and how decisions are documented. A veteran-owned identity may help you find a values-aligned company, but the estimate and project process should confirm whether the fit is right.
 
