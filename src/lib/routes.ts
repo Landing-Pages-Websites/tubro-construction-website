@@ -47,7 +47,7 @@ export const CORE_ROUTES_BEFORE_CITIES: SiteRoute[] = [
   { path: "/custom-home-services", slug: "custom-home-services", title: "Custom Home Builder in King & Pierce Counties | Tubro Construction" },
   { path: "/recent-projects", slug: "recent-projects", title: "Residential Remodeling Projects | Tubro Construction" },
   { path: "/about-us", slug: "about-us", title: "Meet the Tubro Construction Team" },
-  { path: "/service-areas", slug: "service-areas", title: "Home Remodeling Service Areas in Western Washington" },
+  { path: "/service-areas", slug: "service-areas", title: "Home Remodeling Service Areas | Tubro Construction" },
   { path: "/blog", slug: "blog", title: "Remodeling Tips & Articles | Tubro Construction" },
   { path: "/careers", slug: "careers", title: "Construction Careers | Tubro Construction" },
   { path: "/contact", slug: "contact", title: "Contact Tubro Construction" },

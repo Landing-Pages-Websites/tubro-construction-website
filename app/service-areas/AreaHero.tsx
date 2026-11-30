@@ -13,8 +13,8 @@ export function AreaHero(): ReactElement {
         <Image src={exterior} alt="Tubro exterior staining project with natural wood siding" fill priority sizes="(min-width: 768px) 48vw, 88vw" />
       </div>
       <div className={styles.heroCopy}>
-        <p className={styles.eyebrow}>Western Washington / Service areas</p>
-        <h1 id="area-heading">Home remodeling service areas in Western Washington.</h1>
+        <p className={styles.eyebrow}>King and Pierce Counties / Service areas</p>
+        <h1 id="area-heading">Home remodeling service areas in King and Pierce Counties.</h1>
         <p className={styles.heroBody}>Residential remodeling across King and Pierce Counties, including kitchens, bathrooms, additions, and painting. Tell us where your project is and what you are planning.</p>
         <a data-mega-cta="area-hero-estimate" className={styles.button} href="/schedule-an-estimate">Request a Free Estimate <ArrowUpRight aria-hidden="true" /></a>
         <a className={styles.textLink} href="#city-directory">Find your city <ArrowDown aria-hidden="true" /></a>
