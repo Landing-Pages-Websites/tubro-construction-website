@@ -5,7 +5,7 @@ import type { ReactElement } from "react";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/shared/SiteFooter";
 import { relatedBlogPosts, type BlogPost } from "@/lib/blog-posts";
-import { articleSchema } from "@/lib/article-schema";
+import { articleFaqSchema, articleSchema } from "@/lib/article-schema";
 import { ArticleBody } from "./ArticleBody";
 import { BrandStamp } from "./BrandStamp";
 import styles from "./articles.module.css";
@@ -14,9 +14,10 @@ import styles from "./articles.module.css";
 export function BlogArticle({ post }: { post: BlogPost }): ReactElement {
   const date = new Date(post.publishedDate.length === 10 ? `${post.publishedDate}T12:00:00Z` : post.publishedDate).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
   const schema = articleSchema(post);
+  const faqSchema = articleFaqSchema(post);
   return <div className={styles.article}>
     <SiteHeader />
-    <main id="main-content" tabIndex={-1}>{post.kind === "article" && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />}
+    <main id="main-content" tabIndex={-1}>{post.kind === "article" && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, "\\u003c") }} />}{faqSchema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema).replace(/</g, "\\u003c") }} />}
       <nav className={styles.breadcrumb} aria-label="Breadcrumb"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/blog">Blog</Link><span aria-hidden="true">/</span><span aria-current="page">{post.category}</span></nav>
       <article><header className={styles.articleHeader}><p className={styles.label}>{post.category}</p><h1>{post.title}</h1><p className={styles.dek}>{post.description}</p>{post.publishedDate && <div className={styles.byline}><span>By {post.author}</span><time dateTime={post.publishedDate}>{date}</time></div>}</header>
         {post.kind === "article" && <aside className={styles.bookingTop} aria-label="Request a free estimate"><p>Ready to talk about your project?</p><Link data-mega-cta="article-booking-estimate" href="/schedule-an-estimate">Request a Free Estimate</Link></aside>}
