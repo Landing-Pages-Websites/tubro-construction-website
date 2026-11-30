@@ -57,7 +57,7 @@ The property shapes what can be designed and how work may be carried out. Gather
 * Ask what site investigations or professional input may be needed before design decisions are settled.
 * Confirm which local requirements and approvals apply to the specific property and proposed work.
 
-Permit requirements vary with location and project details. Ask which parts of the scope need review, who confirms that, and when the check should happen. The [service areas page](https://www.tubroconstruction.com/service-areas) describes communities Tubro serves, but it does not determine a particular property’s approvals. Washington State’s Department of Labor & Industries provides information about permits and inspections for construction work; use its [Licensing and Permits resource](https://www.lni.wa.gov/licensing-permits/) as a starting point, then confirm requirements with the local authority responsible for your property and scope.
+Permit requirements vary with location and project details. Ask which parts of the scope need review, who confirms that, and when the check should happen. The [service areas page](https://www.tubroconstruction.com/service-areas) describes communities Tubro serves, but it does not determine a particular property’s approvals. Washington State’s Department of Labor & Industries provides information about permits and inspections for construction work; use its Licensing and Permits resource as a starting point, then confirm requirements with the local authority responsible for your property and scope.
 
 ## How do design and material decisions fit together?
 

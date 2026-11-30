@@ -25,7 +25,7 @@ Start with the parties and the property. The contract should name the homeowner,
 
 Then read the scope as if you were explaining the job to a neighbor. A useful scope says which rooms change, which work is included, and which work is not. "Remodel the kitchen" is not a scope. A scope names demolition, framing, cabinets, counters, plumbing and electrical fixture locations, flooring, paint, and whether appliances are owner-supplied. The same standard applies to a bathroom, an addition, or a new home. If a line is vague, ask for it in writing before you sign.
 
-Washington also requires a specific homeowner disclosure on many residential jobs of $1,000 or more, before work starts. State law, [RCW 18.27.114](https://app.leg.wa.gov/RCW/default.aspx?cite=18.27.114), calls for a Notice to Customer. It states the registration number, the bond or deposit on file, and the registration expiration date.
+Washington also requires a specific homeowner disclosure on many residential jobs of $1,000 or more, before work starts. State law, RCW 18.27.114, calls for a Notice to Customer. It states the registration number, the bond or deposit on file, and the registration expiration date.
 
 The notice warns that the bond may not cover a claim and that it is shared with other claimants. It also says you may withhold a stated retainage, and that unpaid suppliers or subcontractors may lien the property. You should receive it and sign that you received it. It is a disclosure, not a promise that a problem cannot happen.
 
@@ -74,7 +74,7 @@ A warranty clause should say what the contractor stands behind, for how long, an
 
 Insurance and the bond are also easy to mix up. Washington requires registered contractors to be bonded and insured. The bond is a limited fund that can be claimed for certain losses. The Notice to Customer says it might not cover a claim. Other customers, suppliers, subcontractors, and taxing authorities can claim against that same bond.
 
-Liability insurance is a separate filing. Hiring a registered contractor does not guarantee a trouble-free job. Labor & Industries says registration may provide protections that are not available otherwise. Its [hiring a contractor](https://lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/) steps say to verify the registration, compare written bids, and get a written contract you understand.
+Liability insurance is a separate filing. Hiring a registered contractor does not guarantee a trouble-free job. Labor & Industries says registration may provide protections that are not available otherwise. Its hiring a contractor steps say to verify the registration, compare written bids, and get a written contract you understand.
 
 Read the lien language with the same care. If a supplier or subcontractor is not paid, the property may be liened, and a homeowner can end up paying twice for the same work. The statute says you may request original lien-release documents from each supplier or subcontractor, and that the contractor must provide further information about those documents if you ask. Put the timing of those releases next to the payment schedule so a draw does not outrun the paperwork.
 

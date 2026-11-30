@@ -128,7 +128,7 @@ Ask in advance how conditions that cannot be seen before removal will be handled
 
 ### What reliable source can help me plan selections?
 
-The City of Chicago's [green home remodeling guide for bathrooms](https://www.chicago.gov/dam/city/depts/doe/general/GreenBldsRoofsHomes/GreenRemodeling_Baths.pdf) recommends identifying products, fixtures, and finishes during planning. Use it as a checklist prompt, not a local code reference; the right selections and project requirements depend on your home and scope.
+The City of Chicago's green home remodeling guide for bathrooms recommends identifying products, fixtures, and finishes during planning. Use it as a checklist prompt, not a local code reference; the right selections and project requirements depend on your home and scope.
 
 [Request a free remodeling estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 

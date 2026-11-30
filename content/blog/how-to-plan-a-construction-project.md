@@ -108,7 +108,7 @@ Do not rely on a verbal “we can figure that out later” for a change that aff
 
 A low total is not useful if important work is missing or assumptions are hidden. Compare bids line by line where possible. Look for differences in the work included, materials, allowances, exclusions, start and completion assumptions, warranties, permit fees, cleanup, and the process for changes.
 
-Washington State’s Department of Labor & Industries recommends planning the project, getting written bids, evaluating scope and warranties as well as price, and verifying a contractor’s registration and insurance. Its [Hire Smart Step-by-Step guide](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step) also says a written contract should address the specific work, materials, payment terms, permit fees when applicable, warranties, and change-order processes. Those checks are useful guardrails when turning an idea into an agreement.
+Washington State’s Department of Labor & Industries recommends planning the project, getting written bids, evaluating scope and warranties as well as price, and verifying a contractor’s registration and insurance. Its Hire Smart Step-by-Step guide also says a written contract should address the specific work, materials, payment terms, permit fees when applicable, warranties, and change-order processes. Those checks are useful guardrails when turning an idea into an agreement.
 
 Ask questions when two proposals use the same broad label but describe different work. “Complete bathroom remodel” can mean different things to different contractors. The scope should identify demolition, preparation, waterproofing, fixtures, finishes, ventilation, electrical work, and cleanup when they apply.
 

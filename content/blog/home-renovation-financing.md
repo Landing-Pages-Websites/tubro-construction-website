@@ -39,7 +39,7 @@ Homeowners may look at available savings, a home equity loan, a home equity line
 | Personal loan    | Borrow a specified amount under a lender's repayment terms.                              | Annual percentage rate, total repayment, term, fees, and whether collateral is required.   |
 | Credit card      | Use available revolving credit for purchases.                                            | Rate after any promotional period, fees, and whether the balance can be repaid as planned. |
 
-This table is a comparison checklist, not financial advice or a product recommendation. Read the lender's disclosures and ask questions about anything unclear. The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/) provides general consumer finance information; use lender documents to verify the details of a specific offer.
+This table is a comparison checklist, not financial advice or a product recommendation. Read the lender's disclosures and ask questions about anything unclear. The Consumer Financial Protection Bureau provides general consumer finance information; use lender documents to verify the details of a specific offer.
 
 A useful comparison includes more than the amount you can borrow. Record the interest rate and whether it is fixed or variable, the annual percentage rate (APR), all fees, the payment schedule, the repayment period, the total repayment shown in the offer, and any collateral. Also note when funds could be available and whether the lender requires an estimate, signed contract, inspection, or other documentation before releasing money.
 

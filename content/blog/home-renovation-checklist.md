@@ -43,7 +43,7 @@ Make a list of items that require a specific selection, such as cabinets, counte
 
 ### Permits and project requirements
 
-Permit needs depend on the work and the jurisdiction. Ask the contractor which requirements need to be checked and who will coordinate the applicable steps. For general information and official resources, start with the Washington State Department of Labor & Industries at [L\&I's website](https://www.lni.wa.gov/), then confirm project-specific requirements with the appropriate local authority. Avoid setting a construction start date on the assumption that a review or approval will take a particular number of days.
+Permit needs depend on the work and the jurisdiction. Ask the contractor which requirements need to be checked and who will coordinate the applicable steps. For general information and official resources, start with the Washington State Department of Labor & Industries at L\&I's website, then confirm project-specific requirements with the appropriate local authority. Avoid setting a construction start date on the assumption that a review or approval will take a particular number of days.
 
 ### Access and household logistics
 
@@ -151,7 +151,7 @@ A tentative date may help with planning, but treating it as confirmed before key
 
 ### Where can I check whether permits may apply?
 
-Ask your contractor which requirements need review for the specific work and location. You can consult official state and local resources, including [Washington State Labor & Industries](https://www.lni.wa.gov/), but confirm project-specific questions with the relevant local authority.
+Ask your contractor which requirements need review for the specific work and location. You can consult official state and local resources, including Washington State Labor & Industries, but confirm project-specific questions with the relevant local authority.
 
 ## How can you move forward with a clear plan?
 

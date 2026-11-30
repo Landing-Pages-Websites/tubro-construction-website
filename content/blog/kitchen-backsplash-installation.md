@@ -61,7 +61,7 @@ Ask where the layout will start and what it will look like at the ends. Centerin
 
 Outlets deserve particular attention because tile thickness and the finished wall surface can affect how cover plates sit. Do not assume the tile installer can move an electrical box or alter wiring as part of tile setting. Raise the question before work starts so the appropriate trade can assess it and the sequence can be coordinated.
 
-For homes with older painted or finished surfaces, avoid disturbing material that may require special handling until it has been assessed. The [U.S. Environmental Protection Agency](https://www.epa.gov/) is a starting point for federal environmental and health guidance; seek the appropriate lead-safety information before disturbing older coatings where that concern applies.
+For homes with older painted or finished surfaces, avoid disturbing material that may require special handling until it has been assessed. The U.S. Environmental Protection Agency is a starting point for federal environmental and health guidance; seek the appropriate lead-safety information before disturbing older coatings where that concern applies.
 
 ## What should happen before tile is set?
 

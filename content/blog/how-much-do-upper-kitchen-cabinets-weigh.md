@@ -60,7 +60,7 @@ If you want a method for deciding what belongs in each opening, use the [kitchen
 
 The number that shows up most often in this search is 600 pounds. It comes from a certification test, and it is worth reading carefully.
 
-The [Kitchen Cabinet Manufacturers Association](https://kcma.org/resources/why-choose-certified-cabinetry) describes the tests behind its A161.1 Quality Certification Seal. In that program, shelves and bottoms are loaded at 15 pounds per square foot for seven days. Technicians watch for joint separation or a failure of the cabinet or its mounting. A separate test gradually loads 600 pounds into mounted cabinets to simulate a heavily loaded cabinet. Doors and drawers in the same program are cycled 25,000 times.
+The Kitchen Cabinet Manufacturers Association describes the tests behind its A161.1 Quality Certification Seal. In that program, shelves and bottoms are loaded at 15 pounds per square foot for seven days. Technicians watch for joint separation or a failure of the cabinet or its mounting. A separate test gradually loads 600 pounds into mounted cabinets to simulate a heavily loaded cabinet. Doors and drawers in the same program are cycled 25,000 times.
 
 KCMA also describes a separate impact test. A 3-pound steel ball is dropped onto cabinet bottoms. That test is about durability, not about how many dishes you may store.
 

@@ -66,7 +66,7 @@ Ask what has to be decided before construction can be sequenced. A cover that co
 
 ## How should you check registration and references?
 
-Washington asks homeowners to hire a registered construction contractor and to verify the registration themselves. The Washington State Department of Labor & Industries explains how to [check a contractor's registration, bond, and insurance](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/) before you hire, and it recommends comparing written bids. Registration does not guarantee a problem-free project. It is still a basic check, and it is your check to make, not a line to take from a brochure.
+Washington asks homeowners to hire a registered construction contractor and to verify the registration themselves. The Washington State Department of Labor & Industries explains how to check a contractor's registration, bond, and insurance before you hire, and it recommends comparing written bids. Registration does not guarantee a problem-free project. It is still a basic check, and it is your check to make, not a line to take from a brochure.
 
 Ask for recent outdoor projects you can compare with yours: a cover, a deck connection, or a multi-part outdoor room, not only an indoor remodel. When you call a reference, ask whether one person stayed responsible for questions, whether the written scope matched the built work, and how rain or access was handled. Those answers tell you more than a star rating.
 

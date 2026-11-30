@@ -82,7 +82,7 @@ Permit requirements depend on the specific work and the jurisdiction. Cosmetic f
 
 Describe the proposed scope and location to the appropriate local building department or ask your contractor how permit needs will be checked. Confirm responsibility for applications, inspections, and related coordination before work begins. Ask which parts of the scope trigger a review and whether the estimate includes the time and work associated with required approvals.
 
-The [bathroom-remodel planning article](https://www.northerncraft.org/about-us/news-and-events/36911-what-you-should-know-before-beginning-your-bathroom-remodel.html) offers general planning considerations, but local authorities determine applicable requirements. For a local planning reference, review Tubro's article on [permits for a home remodel in Maple Valley](https://www.tubroconstruction.com/do-i-need-permits-for-a-home-remodel-in-maple-valley-wa), then verify the rules that apply to your project and location.
+The bathroom-remodel planning article offers general planning considerations, but local authorities determine applicable requirements. For a local planning reference, review Tubro's article on [permits for a home remodel in Maple Valley](https://www.tubroconstruction.com/do-i-need-permits-for-a-home-remodel-in-maple-valley-wa), then verify the rules that apply to your project and location.
 
 ## How can you compare estimates fairly?
 

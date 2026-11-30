@@ -41,7 +41,7 @@ Pay attention to usable space, not only the outside dimensions. A table needs ro
 
 Look at the site at different times of day if you can. Notice where the sun falls, where rainwater gathers, and which views you want to keep or screen. Consider privacy, neighboring windows, existing trees, and the location of utilities or outdoor equipment. Share what you know with the contractor, but ask them to assess conditions that are not obvious from the surface.
 
-For a helpful planning reference, Oregon State University Extension's [guide to installing pavers](https://extension.oregonstate.edu/sites/extd8/files/documents/1/howtoinstallpavers.pdf) begins with planning the area and deciding where pavers will go. Its subject is paver installation, so use it as a starting point for layout questions rather than a substitute for a site-specific construction plan.
+For a helpful planning reference, Oregon State University Extension's guide to installing pavers begins with planning the area and deciding where pavers will go. Its subject is paver installation, so use it as a starting point for layout questions rather than a substitute for a site-specific construction plan.
 
 ## Which patio surface should you compare?
 
@@ -54,7 +54,7 @@ The right material depends on appearance, how the area will be used, the existin
 | Natural stone                     | A varied, natural appearance that can complement existing landscape materials | Are thickness and surface texture appropriate for the location? How will irregular edges and transitions be resolved? |
 | Gravel or another loose aggregate | A less formal surface for some garden or seating areas                        | How will the material be contained, kept out of adjacent areas, and maintained over time?                             |
 
-This is a comparison framework, not a ranking. Ask the contractor to explain the installation layers and site preparation proposed for each option. A surface sample can help you judge color and texture, but also look at how the material meets a doorway, step, path, or planting bed. For more general planning ideas, Mississippi State University Extension's [home landscape design guidance](https://extension.msstate.edu/publications/home-landscape-design) recommends forming an overall plan and considering phased installation.
+This is a comparison framework, not a ranking. Ask the contractor to explain the installation layers and site preparation proposed for each option. A surface sample can help you judge color and texture, but also look at how the material meets a doorway, step, path, or planting bed. For more general planning ideas, Mississippi State University Extension's home landscape design guidance recommends forming an overall plan and considering phased installation.
 
 ## What should you ask about drainage and the ground below?
 

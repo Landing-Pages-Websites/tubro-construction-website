@@ -78,7 +78,7 @@ Ask what the work area will look like before, during, and after installation. Co
 
 Clarify how the kitchen will be used while the work is underway. The exact disruption depends on the project scope and sequence, so request a project-specific explanation rather than relying on a general duration. Ask what access the crew needs, which areas should be cleared, and whether any appliances or fixtures will be unavailable during a portion of the work.
 
-Washington homeowners can consult the state Department of Labor & Industries for contractor and construction information. Its official site is [Washington State Labor & Industries](https://lni.wa.gov/). Use official agency resources when checking contractor-related information, and ask the contractor directly which work and responsibilities are covered by the proposed agreement.
+Washington homeowners can consult the state Department of Labor & Industries for contractor and construction information. Its official site is Washington State Labor & Industries. Use official agency resources when checking contractor-related information, and ask the contractor directly which work and responsibilities are covered by the proposed agreement.
 
 ## What should a kitchen countertop replacement estimate include?
 

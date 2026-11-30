@@ -54,7 +54,7 @@ Think through how people and materials will get to the work area. Stair width, t
 
 Permits and code requirements depend on the work and the property. Do not assume every basement finish follows the same requirements. Ask which approvals may apply to the proposed scope and who will confirm them before construction. If the idea includes changes to walls, plumbing, electrical, windows, or a sleeping area, raise those details early. They are not merely finish choices and may affect the plan.
 
-For a reliable starting point, the Washington State Department of Labor & Industries explains its role in electrical permitting and inspections on its [electrical permits and inspections page](https://secure.lni.wa.gov/epispub/rptpermit.aspx). That information concerns electrical work, not every building approval. Confirm requirements for your specific property and the full scope with the relevant local building department; this guide is not a determination that a permit is or is not required.
+For a reliable starting point, the Washington State Department of Labor & Industries explains its role in electrical permitting and inspections on its electrical permits and inspections page. That information concerns electrical work, not every building approval. Confirm requirements for your specific property and the full scope with the relevant local building department; this guide is not a determination that a permit is or is not required.
 
 ## Which basement finishes should you compare?
 
