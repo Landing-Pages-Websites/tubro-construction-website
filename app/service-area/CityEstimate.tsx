@@ -50,9 +50,11 @@ export function CityEstimate({ route }: { route: CityRoute }): ReactElement {
           pagePath={route.path}
           options={[...PROJECT_TYPES]}
           submitLabel={
-            route.citySlug === "auburn" || route.citySlug === "renton"
-              ? "Send Estimate Request"
-              : "Book Your Free Estimate"
+            route.citySlug === "kent"
+              ? "Request Your Free Estimate"
+              : route.citySlug === "auburn" || route.citySlug === "renton"
+                ? "Send Estimate Request"
+                : "Book Your Free Estimate"
           }
           idPrefix={`city-${route.citySlug}`}
           defaultCity={route.city}

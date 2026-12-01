@@ -40,6 +40,7 @@ export function CityServices({
   profile: CityProfile;
 }): ReactElement {
   const photo = CITY_PHOTOS[profile.photos[1]];
+  const services = profile.serviceCards ?? SERVICES;
   return (
     <section data-mega-section="services"
       id="services"
@@ -93,7 +94,7 @@ export function CityServices({
         </figure>
       </div>
       <div className={styles.serviceList}>
-        {SERVICES.map((service) => (
+        {services.map((service) => (
           <a
             href={
               service.title === "Additions & home renovations" && profile.additionsHref

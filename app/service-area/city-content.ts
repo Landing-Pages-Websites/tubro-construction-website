@@ -43,11 +43,18 @@ export const CITY_PHOTOS = {
 export type CityPhoto = (typeof CITY_PHOTOS)[keyof typeof CITY_PHOTOS];
 type PhotoKey = keyof typeof CITY_PHOTOS;
 
+export interface CityServiceCard {
+  title: string;
+  body: string;
+  href: string;
+}
+
 export interface CityProfile {
   intro: string;
   planningTitle: string;
   planningBody: string;
   photos: readonly [PhotoKey, PhotoKey, PhotoKey, PhotoKey];
+  serviceCards?: readonly CityServiceCard[];
   heroHeading?: string;
   heroCtaLabel?: string;
   servicesIntroVariant?: "contractor" | "kitchen";
@@ -91,10 +98,42 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
   kent: {
     intro:
       "You know what could work better at home. Tubro helps Kent homeowners turn those ideas into a residential remodeling plan, with upfront pricing and personal project management.",
-    planningTitle: "Decide what matters most.",
+    planningTitle: "From a free estimate to a clear project handoff.",
     planningBody:
-      "Share the main goal for your Kent remodel and any features you want to keep. A short list of must-haves helps the team understand your priorities before discussing the scope.",
+      "Send your Kent project details, the spaces you want to change, and the priorities you want to keep. Tubro reviews the request with you and provides a free estimate with upfront pricing and no hidden fees. If you approve the work, an assigned project manager coordinates the project and remains your point of contact. Sending the form starts a conversation; it does not book an appointment automatically.",
     photos: ["bath", "shaker", "island", "deck"],
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, flooring, tile, plumbing, lighting, and storage around how your Kent household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a full bathroom remodel or focused update, including tub-to-shower conversions, tile, fixtures, storage, and layout changes.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "If you need more room or better flow, start with what the addition or renovation should make possible and how it connects to your home.",
+        href: "/home-additions",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Set the finish goals for the rooms or exterior surfaces you want refreshed, including preparation and related remodeling work.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Talk through a new home, a deck, or the next possibility for your property.",
+        href: "/custom-home-services",
+      },
+      {
+        title: "General contracting",
+        body: "Bring broader coordination needs, including outdoor living, decks, drywall, roof trusses, or turnkey construction, into one project conversation.",
+        href: "/general-contractor",
+      },
+    ],
   },
   auburn: {
     intro:
