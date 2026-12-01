@@ -70,6 +70,8 @@ export function CityServices({
               We’ll review your project details and confirm the right fit when
               you submit an estimate request.
             </>
+          ) : profile.servicesIntro ? (
+            profile.servicesIntro
           ) : (
             <>
               Explore what Tubro can help you plan. We’ll confirm the fit for your{" "}

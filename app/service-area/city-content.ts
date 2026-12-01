@@ -54,6 +54,7 @@ export interface CityProfile {
   planningTitle: string;
   planningBody: string;
   photos: readonly [PhotoKey, PhotoKey, PhotoKey, PhotoKey];
+  servicesIntro?: string;
   serviceCards?: readonly CityServiceCard[];
   heroHeading?: string;
   heroCtaLabel?: string;
@@ -102,6 +103,8 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
     planningBody:
       "Send your Kent project details, the spaces you want to change, and the priorities you want to keep. Tubro reviews the request with you and provides a free estimate with upfront pricing and no hidden fees. If you approve the work, an assigned project manager coordinates the project and remains your point of contact. Sending the form starts a conversation; it does not book an appointment automatically.",
     photos: ["bath", "shaker", "island", "deck"],
+    servicesIntro:
+      "For Kent homeowners, a useful remodeling plan starts with how you want your home to work. Explore the project paths below, then share your priorities so Tubro can review the scope with you.",
     serviceCards: [
       {
         title: "Kitchen remodeling",
