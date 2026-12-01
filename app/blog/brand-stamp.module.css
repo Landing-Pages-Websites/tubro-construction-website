@@ -6,7 +6,7 @@
   right: clamp(8px, 2.5%, 18px);
   bottom: clamp(8px, 2.5%, 18px);
   z-index: 1;
-  width: clamp(72px, 18%, 168px);
+  width: clamp(108px, 28%, 220px);
   aspect-ratio: 2322 / 634;
   background: transparent url("/images/tc-logo-transparent.png") center / contain no-repeat;
   pointer-events: none;
