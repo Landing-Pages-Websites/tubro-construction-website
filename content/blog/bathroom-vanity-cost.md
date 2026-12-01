@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/bathroom-vanity-cost"
 
 Bathroom vanity cost depends on more than the cabinet price. Size, countertop, sink configuration, storage, plumbing, and the condition of the room all affect the total. If you are planning a bathroom remodel in Western Washington, understanding those pieces can help you compare options without treating a product price as the full project budget.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What does bathroom vanity cost include?
 

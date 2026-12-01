@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/home-addition-cost"
 
 Home addition cost depends on more than the number of square feet you plan to add. The foundation, connection to the existing house, utility work, design choices, permits, site conditions, and finish level all shape the scope. Understanding these variables can help you prepare useful questions and compare proposals on an equal basis.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 **By Rich Tietjen, President**
 

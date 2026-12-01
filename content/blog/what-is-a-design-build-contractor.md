@@ -17,7 +17,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/what-is-a-design-build-co
 
 A **design-build contractor** leads one agreement for design and construction. In a residential project, one team can shape the scope, select materials, and guide construction. This differs from hiring a designer and builder under separate contracts. Ask who prepares drawings, estimates costs, obtains permits, and handles revisions. This guide answers "what is a design build contractor" in plain language.
 
-**Planning a remodel in King or Pierce County?** [Schedule a free estimate with Tubro Construction](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your project and learn how it coordinates design and construction. A design-build arrangement can simplify communication, but it is not automatically the right choice for every homeowner or every scope.
+**Planning a remodel in King or Pierce County?** [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your project and learn how it coordinates design and construction. A design-build arrangement can simplify communication, but it is not automatically the right choice for every homeowner or every scope.
 
 This guide explains what design-build means, where it differs from traditional bid-and-build, and what trade-offs are worth discussing. If you are still comparing providers, see our related [guide to choosing a general contractor](https://www.tubroconstruction.com/how-to-choose-the-right-general-contractor-near-bellevue-and-tacoma); here, the focus is the delivery model rather than a contractor-vetting checklist.
 
@@ -135,4 +135,4 @@ Not always. A design-build contractor is responsible for coordinating design and
 
 If you are weighing how to organize a kitchen, bathroom, or broader home project in King or Pierce County, start by clarifying your goals, priorities, and expected work. Ask how design choices, estimating, construction coordination, and project communication are handled, and request a written explanation of the proposal's scope. The delivery model should fit the project and your preferred level of involvement.
 
-Tubro Construction offers free estimates to homeowners in King and Pierce Counties. [Schedule an estimate](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your project.
+Tubro Construction offers free estimates to homeowners in King and Pierce Counties. [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your project.

@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/patio-contractor-guide"
 
 A patio can become a place to eat, relax, or gather, but a good result starts with more than choosing pavers. Before speaking with a patio contractor, think through how you will use the space, how water should move, and what needs to connect to the house. A clear brief helps you compare estimates on the same scope, even if you are still deciding on materials or details.
 
-[Schedule an estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 By Rich Tietjen, President
 
@@ -130,7 +130,7 @@ It may be possible, but a cover can add structural and coordination questions. E
 
 Compare written scope, preparation, materials, drainage approach, access, cleanup, exclusions, and communication—not only the totals. Ask each contractor to clarify assumptions so you understand what is and is not included.
 
-[Schedule a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Make the first conversation useful
 

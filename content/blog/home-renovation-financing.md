@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/home-renovation-financing
 
 Home renovation financing can help you plan how to pay for a kitchen remodel, bathroom update, addition, or other home project. The most useful first step is not choosing a loan; it is defining the work, understanding the household budget, and then comparing ways to pay. This guide walks through that process for homeowners planning work in Western Washington.
 
-[Contact Tubro Construction to request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you decide before choosing home renovation financing?
 

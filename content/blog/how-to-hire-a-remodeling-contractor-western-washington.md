@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/how-to-hire-a-remodeling-
 
 If you are researching how to hire a remodeling contractor in Western Washington, you are probably trying to solve more than a construction problem. You are trying to protect your home, your budget, your schedule, and your day-to-day peace of mind. A contractor can have attractive photos and a persuasive estimate, but the better hiring decision comes from looking closely at how the company communicates, documents the work, manages trades, and handles changes after the project begins.
 
-**Planning a remodel in King or Pierce County?** [Schedule a free estimate with Tubro Construction](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your goals, scope, and next steps with a local remodeling team.
+**Planning a remodel in King or Pierce County?** [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your goals, scope, and next steps with a local remodeling team.
 
 This guide gives homeowners a practical way to compare contractors before signing. It covers what to verify, what to ask, how to read an estimate, which warning signs deserve attention, and what a well-managed remodeling process should feel like. The goal is not to choose the cheapest proposal. The goal is to choose a qualified partner whose process is clear enough to support a successful project.
 
@@ -173,7 +173,7 @@ That model may be a fit for homeowners who want a single team to help coordinate
 
 You can review the company's [general contracting services](https://www.tubroconstruction.com/general-contractor), [kitchen remodeling services](https://www.tubroconstruction.com/kitchen-remodeling), and [bathroom remodeling services](https://www.tubroconstruction.com/bathroom-remodeling) before an estimate. These pages can help you identify the questions and service details you want to discuss.
 
-**Have questions about your remodeling project?** [Schedule a free estimate with Tubro Construction](https://www.tubroconstruction.com/schedule-an-estimate) to talk through your goals, scope, and project fit before you make a hiring decision.
+**Have questions about your remodeling project?** [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) to talk through your goals, scope, and project fit before you make a hiring decision.
 
 ## Questions to answer before you hire
 

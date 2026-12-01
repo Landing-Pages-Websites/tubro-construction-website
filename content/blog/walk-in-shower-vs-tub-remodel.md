@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/walk-in-shower-vs-tub-rem
 
 Choosing between a walk-in shower and a tub is not just a style decision. It affects how comfortably your household uses the bathroom, how the room handles storage and movement, and how much of the existing layout needs to change.
 
-**[Schedule a free bathroom remodeling estimate with Tubro Construction.](https://www.tubroconstruction.com/schedule-an-estimate)**
+**[Request a free bathroom remodeling estimate](https://www.tubroconstruction.com/schedule-an-estimate)**
 
 In a walk in shower vs tub remodel, a walk-in shower may be the better fit for shower-focused routines and easier entry. A tub may work better for soaking or bathing children. A tub-shower combination can preserve both uses when the room and project scope allow it.
 

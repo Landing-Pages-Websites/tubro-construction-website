@@ -15,7 +15,7 @@ kind: "article"
 ---
 
 <article> <p>If you are researching kitchen remodel cost in Western Washington, you probably want more than a single number. You need to know what the budget includes, which choices create the biggest changes, how long the work may take, and how to compare estimates without overlooking important scope. This guide explains the planning factors for homeowners in King and Pierce Counties, including Maple Valley, Renton, Tacoma, Auburn, and Kent.</p>
-<p> <strong> <a href="/schedule-an-estimate">Schedule a free estimate with Tubro Construction</a>
+<p> <strong> <a href="/schedule-an-estimate">Request a free estimate</a>
 to discuss your kitchen, goals, and project scope.</strong>
 </p>
 <h2>How much does a kitchen remodel cost in Western Washington?</h2>

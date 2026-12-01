@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/outdoor-living-contractor
 
 Choosing among outdoor living contractors is easier when you know what the project includes and who will coordinate it. A covered seating area, a new patio, lighting, or a connection to the house can look like one idea and still involve structure, drainage, and finishes. In King and Pierce Counties, rain and access often change the work as much as the layout does. You do not need a finished design before you talk with a contractor. You do need a clear description of how you want to use the space.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should outdoor living contractors be responsible for?
 
@@ -104,7 +104,7 @@ Say what you do not want, too. If you are not ready to rebuild a deck, or you on
 
 Bring one question about Western Washington weather: where will rain from a new cover go, and who confirms it does not drain toward the house? You are not asking for an engineering study in the first email. You are checking whether the contractor treats water as part of the outdoor living scope. A careful answer belongs in the written estimate, not only in the conversation.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Frequently asked questions about outdoor living contractors
 

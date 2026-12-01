@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/bathroom-tile-installatio
 
 Bathroom tile installation affects how a bathroom looks, feels, and performs every day. A good plan connects the tile product to the surface, the layout to the room, and the finish details to fixtures and transitions. Before choosing a pattern, identify what is being tiled, what conditions may be hidden beneath the existing finish, and whether tile work is part of a larger bathroom remodel.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you decide before choosing bathroom tile?
 
@@ -142,7 +142,7 @@ Have it evaluated before tile is installed. Preparation depends on the substrate
 
 Resolve selections early enough to confirm dimensions, openings, edges, and transitions before installation. If a product or fixture changes, share that information promptly and ask whether the layout or scope needs to be revised.
 
-[Schedule a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Make your estimate conversation specific
 

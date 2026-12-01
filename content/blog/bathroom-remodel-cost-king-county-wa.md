@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/bathroom-remodel-cost-kin
 
 If you are researching **bathroom remodel cost in King County, WA**, a realistic early planning range is about $8,000 to $40,000 or more, depending on the scope. A focused update may stay near the lower end, while a full renovation with layout changes, extensive tile, premium finishes, or concealed repairs can move well above the upper end. These are planning benchmarks, not a quote for a specific home. For broader planning context, review Tubro Construction's [Western Washington bathroom cost guide](https://www.tubroconstruction.com/bathroom-remodel-cost-in-western-washington).
 
-**[Schedule a free estimate with Tubro Construction](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your King County bathroom, priorities, and project scope.**
+**[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your King County bathroom, priorities, and project scope.**
 
 ## What is the average bathroom remodel cost in King County?
 

@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/small-kitchen-remodel"
 
 A small kitchen remodel can make everyday cooking easier without requiring a dramatic expansion. The best plan starts with the way you use the room: where groceries land, how you move between the sink and range, what you need to store, and which parts of the kitchen create daily friction. Once those priorities are clear, you can compare practical improvements with larger layout changes and decide where the project scope should go.
 
-[Schedule an estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should a small kitchen remodel improve first?
 
@@ -94,7 +94,7 @@ You do not need a complete design to start a useful conversation. Bring a rough 
 
 It is also helpful to explain how the kitchen is used, who cooks, and whether the project needs to account for access to other parts of the home during construction. Ask how design and material selection fit into the process, what information the estimator needs, and how changes to scope are discussed. These questions help set expectations early. You can also view [recent project examples](https://www.tubroconstruction.com/recent-projects) to consider the range of remodeling details you may want to discuss.
 
-[Schedule a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Frequently asked questions about a small kitchen remodel
 

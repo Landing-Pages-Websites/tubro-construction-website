@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/custom-home-builders-or-w
 
 When a home no longer supports how your household lives, the right answer is not automatically a larger renovation or a clean-sheet build. Start by separating the changes your existing structure can realistically support from the goals that would require a different home or site.
 
-**Book Your Free Estimate:** [Schedule an Estimate](https://www.tubroconstruction.com/schedule-an-estimate) or call [253-216-2633](tel:2532162633).
+**Book Your Free Estimate:** [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) or call [253-216-2633](tel:2532162633).
 
 For King and Pierce County homeowners, custom home builders may be the better fit when the desired layout, structure, or lot plan cannot be achieved effectively within the existing house. A whole-home remodel may fit when the property, location, and core structure remain valuable and the changes can be designed around them.
 
@@ -139,4 +139,4 @@ Ask how the team evaluates the existing home or property, develops the design, c
 
 ## Book Your Free Estimate
 
-Choosing between a whole-home remodel and new construction starts with understanding how your goals fit the property, existing structure, and long-term plans. A focused conversation can help clarify the scope, questions, and next steps without committing you to one path. When you are ready, [Book Your Free Estimate](https://www.tubroconstruction.com/schedule-an-estimate) and talk through your project with Tubro Construction at [253-216-2633](tel:2532162633).
+Choosing between a whole-home remodel and new construction starts with understanding how your goals fit the property, existing structure, and long-term plans. A focused conversation can help clarify the scope, questions, and next steps without committing you to one path. When you are ready, [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) and talk through your project with Tubro Construction at [253-216-2633](tel:2532162633).

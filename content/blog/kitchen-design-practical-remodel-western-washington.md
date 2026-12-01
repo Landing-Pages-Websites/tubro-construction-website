@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/kitchen-design-practical-
 
 A thoughtful kitchen design starts with how you cook, move, clean, and gather—not with a cabinet color or a trend. Before construction begins, decisions about workflow, storage, layout, cabinetry, surfaces, lighting, and appliances should work together so the finished room supports everyday routines. A little preparation also makes it easier to explain priorities and compare options.
 
-[Schedule a free kitchen remodeling estimate](https://www.tubroconstruction.com/contact)
+[Request a free kitchen remodeling estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should a kitchen design solve first?
 
@@ -118,7 +118,7 @@ You do not need a perfect plan before asking for an estimate. A concise brief is
 
 Tubro Construction is a veteran-owned residential remodeling and general contracting company serving King and Pierce Counties in Western Washington. Its project process includes an assigned project manager as a point of contact, and the company emphasizes communication, personalized service, and transparent upfront pricing. During an estimate conversation, ask how the project goals, design choices, material selections, and next steps will be discussed.
 
-[Request a free kitchen remodeling estimate](https://www.tubroconstruction.com/contact)
+[Request a free kitchen remodeling estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Frequently asked questions about kitchen design
 

@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/kitchen-backsplash-instal
 
 Kitchen backsplash installation can protect the wall behind a sink or range while giving the room a finished look. The right plan accounts for tile, layout, wall condition, outlets, edges, and the countertop and cabinets around it. If you are considering kitchen backsplash installation as part of a larger update, making these decisions early can help keep the scope clear.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you decide before choosing a backsplash?
 

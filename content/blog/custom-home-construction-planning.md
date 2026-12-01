@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/custom-home-construction-
 
 Custom home construction planning is easier when you turn broad ideas into a set of priorities, questions, and decisions that can be explored in sequence. You do not need a perfect plan before starting a conversation. A clear picture of how you want the home to work, what matters most, and what is still uncertain gives a builder a useful starting point.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 For homeowners in Western Washington, planning also means understanding the property, coordinating design choices, and checking what approvals may apply before work begins. Tubro Construction provides custom home design-build services and uses a six-stage process for custom home construction. The exact scope, sequence, and schedule depend on the project; early planning is where those questions should be surfaced, not guessed at.
 
@@ -156,7 +156,7 @@ Share your priorities and what you can reasonably invest, even if you do not hav
 
 Design discussions can clarify priorities and tradeoffs. Ask how revisions are evaluated, documented, and reflected in scope before decisions are finalized.
 
-[Schedule an estimate](https://www.tubroconstruction.com/schedule-an-estimate)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Start with the questions you have
 

@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/veteran-owned-remodeling-
 
 When you search for a veteran owned remodeling contractor, you may be looking for more than a label. You want a company that communicates clearly, keeps its word, manages details, and treats your home with respect. Veteran ownership can be a meaningful part of that story. But it should be one part of a larger evaluation that includes licensing, scope, pricing, project management, and references. For the full evaluation framework, start with Tubro's [guide to hiring a remodeling contractor in Western Washington](https://www.tubroconstruction.com/blog/how-to-hire-a-remodeling-contractor-western-washington).
 
-**[Schedule a free estimate with Tubro Construction](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your remodeling goals in Western Washington.**
+**[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) to discuss your remodeling goals in Western Washington.**
 
 Tubro Construction is veteran-owned by Rich Tietjen, a U.S. Army veteran who served as a medic. The company serves homeowners in King County and Pierce County with remodeling, general contracting, design-build, painting, and custom home services. Here is how to think about veteran ownership while comparing contractors for your next project.
 

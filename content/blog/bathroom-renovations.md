@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/bathroom-renovations"
 
 Bathroom renovations can make a room work better every day, but the right plan depends on more than choosing tile or a new vanity. Start by identifying what is not working, deciding how much of the room needs to change, and setting priorities before comparing materials or estimates. A few clear notes are enough to begin.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 You do not need a complete design before reaching out. A clear description of your goals can help start a useful conversation about the next steps. Tubro Construction serves homeowners in King and Pierce Counties in Western Washington. Each project has an assigned project manager, and estimates are free.
 
@@ -133,7 +133,7 @@ Some choices may remain open during planning, but delaying decisions can affect 
 
 Timing depends on scope, selections, site conditions, and coordination required. Ask for a project-specific schedule after the work is defined. The overview of [how long a bathroom remodel can take in Washington](https://www.tubroconstruction.com/how-long-does-a-bathroom-remodel-take-in-washington) can help you prepare questions, but it cannot determine the schedule for your particular home.
 
-[Contact Tubro Construction to discuss a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free bathroom estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## How can you move forward with a clear plan?
 

@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/kitchen-cabinet-installat
 
 Kitchen cabinet installation can change how your kitchen stores cookware, supports meal preparation, and connects to appliances. The best results start with practical planning: decide what is not working, verify the room and appliance details, and agree on exactly what the estimate includes. If you are considering a larger project, review [kitchen remodeling options](https://www.tubroconstruction.com/kitchen-remodeling) as part of the conversation.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you plan before kitchen cabinet installation?
 

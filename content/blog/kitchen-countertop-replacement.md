@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/kitchen-countertop-replac
 
 Kitchen countertop replacement can change the look and daily function of a kitchen, but choosing a color is only one part of planning. Before you request an estimate, decide what the new surface should solve, what existing features should stay, and which details need coordination. These questions can help you compare materials and understand the work proposed for your home.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you decide before replacing kitchen countertops?
 

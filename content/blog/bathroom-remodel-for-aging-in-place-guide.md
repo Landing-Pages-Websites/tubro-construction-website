@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/bathroom-remodel-for-agin
 
 A bathroom remodel for aging in place can make daily routines easier now and help the room adapt as mobility or preferences change. Begin with the tasks that are difficult: entering the shower, standing at the vanity, reaching controls, or moving through a narrow doorway. You do not need every finish selected before you talk with a contractor; a clear list of concerns is a practical starting point.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What does aging in place mean in a bathroom?
 
@@ -128,7 +128,7 @@ Start with tasks that are difficult and describe what happens. Share photos, pri
 
 Compare demolition, preparation, plumbing, electrical work, waterproofing, fixtures, finishes, allowances, exclusions, and handling of concealed conditions. Ask for unclear items to be explained in writing before choosing a proposal.
 
-[Schedule a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## Make the next step practical
 

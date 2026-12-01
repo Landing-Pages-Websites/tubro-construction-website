@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/home-renovation-budget-es
 
 A home renovation budget estimator is most useful when it helps you describe the work, compare options, and identify what still needs to be confirmed. It cannot replace a project-specific estimate: the cost of a remodel depends on the home, the scope, materials, and conditions uncovered during planning or construction. Start with your goals, then build a working budget that makes important decisions visible.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should a home renovation budget estimator tell you?
 

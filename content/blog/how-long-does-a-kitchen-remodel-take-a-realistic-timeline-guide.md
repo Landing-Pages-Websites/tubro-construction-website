@@ -13,7 +13,7 @@ description: "Wondering how long does a kitchen remodel take? Learn the phases, 
 canonicalPath: "https://www.tubroconstruction.com/blog/how-long-does-a-kitchen-remodel-take-a-realistic-timeline-guide"
 ---
 
-**Ready to talk through your kitchen project?** [Schedule an Estimate](https://www.tubroconstruction.com/schedule-an-estimate) with Tubro Construction for a free estimate and a clearer path forward.
+**Ready to talk through your kitchen project?** [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) with Tubro Construction for a free estimate and a clearer path forward.
 
 A kitchen remodel rarely follows a calendar that looks identical from one home to the next. Replacing finishes may involve a very different sequence than changing the layout, moving plumbing, adding an island, or coordinating new cabinets, countertops, flooring, tile, appliances, and lighting.
 
@@ -121,4 +121,4 @@ Common possibilities include scope changes, late selections, hidden conditions d
 
 ## Schedule Your Kitchen Remodeling Estimate
 
-A clearer timeline starts with a conversation about your kitchen's scope, priorities, and the decisions that may affect the work. Tubro Construction can help you understand the planning steps and choose a practical path forward without promising a one-size-fits-all schedule. [Schedule an Estimate](https://www.tubroconstruction.com/schedule-an-estimate) for a free kitchen remodeling estimate or request a quote, and take the next step toward a well-planned project.
+A clearer timeline starts with a conversation about your kitchen's scope, priorities, and the decisions that may affect the work. Tubro Construction can help you understand the planning steps and choose a practical path forward without promising a one-size-fits-all schedule. [Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate) for a free kitchen remodeling estimate or request a quote, and take the next step toward a well-planned project.

@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/home-renovation-checklist
 
 A useful home renovation checklist does more than collect tasks. It puts decisions in an order that helps you understand what must happen before construction can start, what may overlap, and where a change could affect later work. The guide below focuses on building a practical project schedule for a remodel, addition, or other home construction project in Western Washington.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you define before building a project schedule?
 

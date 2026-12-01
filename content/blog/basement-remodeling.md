@@ -15,7 +15,7 @@ canonicalPath: "https://www.tubroconstruction.com/blog/basement-remodeling"
 
 Basement remodeling can make underused space more comfortable and useful, but a successful plan starts with what a finished photo cannot show. Before choosing flooring or paint, consider moisture, ceiling height, utilities, access, and how your household will use the space. You do not need a complete design before asking questions; a clear list of goals is a useful first step.
 
-[Request a free estimate](https://www.tubroconstruction.com/contact)
+[Request a free estimate](https://www.tubroconstruction.com/schedule-an-estimate)
 
 ## What should you decide before planning basement remodeling?
 
