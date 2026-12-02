@@ -52,7 +52,7 @@ export function CityEstimate({ route }: { route: CityRoute }): ReactElement {
           submitLabel={
             route.citySlug === "kent"
               ? "Request Your Free Estimate"
-              : route.citySlug === "auburn" || route.citySlug === "renton"
+              : route.citySlug === "auburn" || route.citySlug === "renton" || route.citySlug === "puyallup"
                 ? "Send Estimate Request"
                 : "Book Your Free Estimate"
           }
