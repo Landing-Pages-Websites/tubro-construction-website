@@ -295,10 +295,46 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
   },
   puyallup: {
     intro:
-      "Bring new life to the rooms you use every day. Tubro helps Puyallup homeowners plan kitchen, bathroom, and whole-home remodels with upfront pricing, personal project management, and a free estimate.",
-    planningTitle: "Start with what you want to change.",
+      "Tubro Construction helps Puyallup homeowners plan residential remodeling and general contracting, from kitchens and bathrooms to additions, painting, and outdoor living. Pierce County coverage starts with a free estimate and upfront pricing.",
+    planningTitle: "Tell us about the Puyallup property.",
     planningBody:
-      "For your Puyallup project, tell us which rooms or outdoor spaces you are thinking about and what is not working today. A short list of priorities helps the team review the scope with you.",
-    photos: ["island", "dark", "bright", "deck"],
+      "Puyallup sits in Pierce County, and Tubro serves it from the Maple Valley area rather than from a Puyallup office. Share the project city, the rooms or outdoor spaces you want to change, and what is not working today. The team reviews the property and scope before discussing next steps.",
+    photos: ["deck", "shaker", "bath", "island"],
+    heroHeading: "Construction and Remodeling in Puyallup, WA",
+    heroCtaLabel: "Request a Free Estimate",
+    servicesIntro:
+      "Puyallup construction work at Tubro covers residential remodeling and general contracting. Start with the service that matches the space, then send the property details so the team can confirm the fit.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan a Puyallup kitchen around how the household cooks and gathers, including layout, cabinetry, countertops, and storage.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a full bathroom remodel or a focused update, including showers, tile, fixtures, and storage for a Puyallup home.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "When a Puyallup home needs more room or a better connection between rooms, start with what the addition or renovation should make possible.",
+        href: "/home-additions",
+      },
+      {
+        title: "General contracting",
+        body: "Use one project conversation for broader Puyallup construction work, including coordination across trades, outdoor living, and turnkey remodeling.",
+        href: "/general-contractor",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Set the finish goals for the rooms or exterior surfaces you want refreshed as part of a Puyallup remodel.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Puyallup outdoor work in Tubro’s portfolio includes an outdoor kitchen and fireplace rebuild. Talk through a new home, a deck, or the outdoor space you want to use more.",
+        href: "/custom-home-services",
+      },
+    ],
   },
 };

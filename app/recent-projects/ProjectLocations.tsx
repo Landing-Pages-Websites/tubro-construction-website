@@ -44,6 +44,8 @@ const PROJECTS: ProjectExample[] = [
     title: "Outdoor Kitchen with Fireplace",
     location: "Puyallup, WA",
     detail: "Outdoor kitchen and fireplace rebuild",
+    href: "/service-area/home-remodeling-puyallup",
+    linkLabel: "Puyallup remodeling",
   },
   {
     title: "Kitchen Renovation",
