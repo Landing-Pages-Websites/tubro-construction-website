@@ -123,7 +123,7 @@ export function CityPageLayout({ route }: { route: CityRoute }): ReactElement {
         {route.citySlug === "bonney-lake" ? <BonneyLakeSchema /> : null}
         <CityHero route={route} profile={profile} />
         <CityTrust />
-        <CityProcess />
+        <CityProcess profile={profile} />
         <CityServices city={route.city} profile={profile} />
         <CityProjects profile={profile} />
         <CityQuestions city={route.city} profile={profile} />

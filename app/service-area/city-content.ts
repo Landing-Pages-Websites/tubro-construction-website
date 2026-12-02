@@ -60,6 +60,7 @@ export interface CityProfile {
   heroCtaLabel?: string;
   servicesIntroVariant?: "contractor" | "kitchen";
   additionsHref?: string;
+  processVariant?: "renton";
 }
 
 export const CITY_PROFILES: Record<string, CityProfile> = {
@@ -95,6 +96,36 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
       "Tell us which rooms you use now, what feels difficult, and what you want to change. Kitchens, bathrooms, additions, and finishes are useful starting points for a conversation about your Renton home remodel.",
     photos: ["shaker", "dark", "bright", "bath"],
     heroCtaLabel: "Request a Free Estimate",
+    servicesIntro:
+      "Explore remodeling options for Renton homes, then share your priorities in an estimate request. Tubro will review the property, project details, and desired outcome to confirm the right fit.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, flooring, tile, plumbing, lighting, and storage around how your Renton household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a full bathroom remodel, tub-to-shower conversion, tile, fixture upgrades, or layout changes based on how your Renton household uses the space.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "Explore an addition or home renovation when your Renton household needs more room, better flow, or a different way to use the space.",
+        href: "/general-contractor",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Refresh interior or exterior surfaces with a painting plan that fits your Renton home and the rest of the project.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Talk through a new home, a deck, or the next possibility for your property.",
+        href: "/custom-home-services",
+      },
+    ],
+    processVariant: "renton",
   },
   kent: {
     intro:
