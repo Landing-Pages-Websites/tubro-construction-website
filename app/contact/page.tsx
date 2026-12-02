@@ -44,6 +44,10 @@ export default function Page(): ReactElement {
                   <span className={styles.label}>Email project details</span>
                   <span>{BRAND.email}<ArrowUpRight aria-hidden="true" /></span>
                 </a>
+                <a className={styles.registration} href={BRAND.contractorRegistrationUrl} rel="noopener noreferrer">
+                  <span className={styles.label}>Verify our Washington registration</span>
+                  <span>{BRAND.contractorRegistration}<ArrowUpRight aria-hidden="true" /></span>
+                </a>
               </div>
               <div className={styles.note}>
                 <span aria-hidden="true" className={styles.noteNumber}>01 —</span>

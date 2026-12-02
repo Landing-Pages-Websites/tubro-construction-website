@@ -15,6 +15,8 @@ export const BRAND = {
   // WA L&I contractor registration, active as of November 26, 2026.
   // License TUBROCI900DR, effective through April 23, 2028. Not a street address.
   contractorRegistration: "WA Contractor Reg. TUBROCI900DR",
+  contractorRegistrationUrl:
+    "https://secure.lni.wa.gov/verify/Detail.aspx?LIC=TUBROCI900DR&SAW=&UBI=602996932",
   discount:
     "Active-duty military members and first responders receive 10% off.",
   careersNote: "Looking to build a career? Resumes are welcome by email at",
