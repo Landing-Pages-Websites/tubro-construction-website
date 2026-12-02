@@ -45,9 +45,9 @@ A trustworthy contractor does not promise that every project will be free of sur
 
 These are not exclusively military traits. They are professional habits any homeowner should look for. Veteran ownership can provide context for the owner's approach, while the company's actual process shows how that approach works in practice.
 
-## The 5% Military and First Responder Discount Explained
+## The 10% Military and First Responder Discount Explained
 
-Tubro Construction offers a 5% discount for active-duty military members and first responders. This offer is especially relevant for homeowners connected to military or public-safety communities who are already considering a remodeling project. Ask about eligibility when you schedule your estimate so the team can explain how the offer applies to your project.
+Tubro Construction offers a 10% discount for active-duty military members and first responders. This offer is especially relevant for homeowners connected to military or public-safety communities who are already considering a remodeling project. Ask about eligibility when you schedule your estimate so the team can explain how the offer applies to your project.
 
 The discount should be considered alongside the full scope of work, not as the only reason to choose a contractor. A useful estimate should still explain what is included, which selections are allowances, how changes are handled, and what the project team expects from the homeowner. Comparing the complete scope helps you understand the value of the proposal rather than focusing on one line item.
 
