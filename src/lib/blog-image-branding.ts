@@ -11,7 +11,6 @@ const UNSTAMPED_BLOG_IMAGES = new Set([
   "/images/blog/legacy-468bd559a8979185.jpg",
   "/images/blog/legacy-9ef2af83348918a5.jpg",
   "/images/blog/legacy-ab8e9d8d82103bef.jpg",
-  "https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/b002784f-9543-4362-8814-b7da19078f23/how-much-do-upper-kitchen-cabinets-weigh-766193.webp",
   // Blank decorative graphic and line icons, not photos.
   "/images/blog/legacy-23e50d70eadffc2b.png",
   "/images/blog/legacy-4bacecac1bc46d98.png",
