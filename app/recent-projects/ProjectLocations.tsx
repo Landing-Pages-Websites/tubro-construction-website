@@ -81,10 +81,10 @@ export function ProjectLocations(): ReactElement {
   return <section data-mega-section="project-locations" id="project-locations" className={styles.locations} aria-labelledby="project-locations-heading">
     <div className={styles.heading}>
       <div>
-        <p>From the live portfolio</p>
+        <p>Close to home</p>
         <h2 id="project-locations-heading">Project Locations and Details</h2>
       </div>
-      <p>These showcase projects and locations are from Tubro Construction’s public project portfolio. Photos and the full project map stay in the interactive portfolio above.</p>
+      <p>Recent Tubro Construction projects and where they were built across King and Pierce Counties.</p>
     </div>
     <ul className={styles.locationList}>
       {PROJECTS.map((project) => <li key={`${project.title}-${project.location}`}>

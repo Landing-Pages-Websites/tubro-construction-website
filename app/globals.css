@@ -110,16 +110,7 @@ form input:not([type="radio"]):not([type="checkbox"]), form select, form button 
 form label:has(input:is([type="radio"], [type="checkbox"])) { min-height: 44px; }
 form a[href^="mailto:"] { display: inline-flex; align-items: center; min-height: 44px; overflow-wrap: anywhere; }
 form fieldset { min-inline-size: 0; }
-.portfolio-controls { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 24px; }
 .a-project-proof { background: #1d1b1a; color: #fff; }
-.a-project-proof .portfolio-controls :is(button, a) { color: #e8efe8; }
-.portfolio-controls :is(button, a), .portfolio-placeholder button { min-height: 44px; padding: 10px 16px; color: var(--color-action-deep); border: 1px solid currentColor; font-size: 14px; }
-.portfolio-controls :is(button, a):hover, .portfolio-placeholder button:hover { background: var(--color-sage); }
-.a-project-proof .portfolio-controls :is(button, a):hover { color: #1d1b1a; }
-.portfolio-help { font-size: 14px; line-height: 1.6; margin-block: 12px; }
-.portfolio-placeholder { display: grid; place-items: center; background: var(--color-sage); }
-.deferred-portfolio iframe:focus { outline: 3px solid var(--color-action-deep); outline-offset: 4px; }
-.deferred-portfolio:focus-within { scroll-margin-top: 100px; }
 @media (max-width: 359px) {
   header > div > a[aria-label="Tubro Construction home"] { flex-shrink: 1; min-width: 0; padding-right: 0; }
   header > div > a[aria-label="Tubro Construction home"] img { max-width: 100%; height: auto; }
@@ -134,6 +125,4 @@ form, form input, form textarea, form select { min-width: 0; max-width: 100%; }
 @media (max-width: 359px) {
   .service-estimate-prompt > a { flex-shrink: 1; }
   form button { overflow-wrap: anywhere; }
-  .portfolio-controls { display: block; }
-  .portfolio-controls :is(a, button) { display: block; margin-block: 8px; }
 }
