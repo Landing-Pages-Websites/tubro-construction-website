@@ -1,7 +1,8 @@
 import { DeferredPortfolio } from "@/components/shared/DeferredPortfolio";
 import type { ReactElement } from "react";
 import { ArrowRight } from "lucide-react";
-import { WORK } from "@/lib/content";
+import { BRAND, WORK } from "@/lib/content";
+import { GoogleReviews } from "./GoogleReviews";
 
 export function GalleryA(): ReactElement {
   return (
@@ -9,6 +10,9 @@ export function GalleryA(): ReactElement {
       <div className="a-project-proof-inner">
         <h2 id="work-a-heading">{WORK.heading}</h2>
         <p className="a-project-proof-intro">{WORK.body}</p>
+        {process.env.GOOGLE_PLACES_API_KEY && process.env.GOOGLE_PLACE_ID && (
+          <GoogleReviews mapsHref={BRAND.mapsHref} />
+        )}
         <DeferredPortfolio className="a-project-frame" title="Tubro Construction projects and homeowner reviews" />
         <a className="a-project-gallery-link" href="/recent-projects#project-gallery">Explore more Tubro projects <ArrowRight aria-hidden="true" /></a>
         <div className="a-project-booking">
