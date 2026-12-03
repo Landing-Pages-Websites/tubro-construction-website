@@ -11,7 +11,7 @@ import DetailRail from "./DetailRail";
 import { projects, type Category, type Project } from "./projects";
 import s from "./portfolio.module.css";
 import { useTextEntrances } from "./useTextEntrances";
-import { RealWorkPortfolio } from "./RealWorkPortfolio";
+import { ProjectLocations } from "./ProjectLocations";
 
 export default function ProjectPortfolio(): ReactElement {
   const entranceRoot = useTextEntrances();
@@ -28,7 +28,7 @@ export default function ProjectPortfolio(): ReactElement {
       <span data-text-enter="body" data-text-delay="200"><Check size={17} /> Remodeling since 2010</span>
     </section>
     <ProjectGallery category={category} onCategory={setCategory} onOpen={open} />
-    <RealWorkPortfolio />
+    <ProjectLocations />
     <section data-mega-section="commercial-remodeling" id="commercial-remodeling" className={s.details} aria-labelledby="commercial-remodeling-heading">
       <div className={s.sectionHeading}>
         <div>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import type { ReactElement } from "react";
-import styles from "./realwork.module.css";
+import styles from "./project-locations.module.css";
 
 type ProjectExample = {
   title: string;
@@ -10,7 +10,6 @@ type ProjectExample = {
   linkLabel?: string;
 };
 
-// Showcase projects and locations visible in Rich's public Realworks portfolio on November 6, 2026.
 const PROJECTS: ProjectExample[] = [
   {
     title: "Elegant Bathroom Renovation",
@@ -81,10 +80,10 @@ export function ProjectLocations(): ReactElement {
   return <section data-mega-section="project-locations" id="project-locations" className={styles.locations} aria-labelledby="project-locations-heading">
     <div className={styles.heading}>
       <div>
-        <p>From the live portfolio</p>
+        <p>Completed projects</p>
         <h2 id="project-locations-heading">Project Locations and Details</h2>
       </div>
-      <p>These showcase projects and locations are from Tubro Construction’s public project portfolio. Photos and the full project map stay in the interactive portfolio above.</p>
+      <p>See where Tubro Construction has completed remodeling projects across King and Pierce Counties.</p>
     </div>
     <ul className={styles.locationList}>
       {PROJECTS.map((project) => <li key={`${project.title}-${project.location}`}>
