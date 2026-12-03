@@ -4,7 +4,6 @@ import { designedPageMetadata } from "@/components/site/DesignedPage";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/shared/SiteFooter";
 import ProjectPortfolio from "./ProjectPortfolio";
-import { RealWorkEmbed } from "./RealWorkEmbed";
 import styles from "./shell.module.css";
 
 const SLUG = "recent-projects";
@@ -90,20 +89,12 @@ const serviceSchema = {
   ],
 };
 
-type Props = { searchParams: Promise<{ embed?: string }> };
+export const metadata: Metadata = {
+  ...designedPageMetadata(SLUG),
+  description: "See Tubro Construction kitchen, bathroom, and home remodeling projects in King and Pierce Counties, then request a free estimate for your home.",
+};
 
-export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
-  const { embed } = await searchParams;
-  return {
-    ...designedPageMetadata(SLUG),
-    description: "See Tubro Construction kitchen, bathroom, and home remodeling projects in King and Pierce Counties, then request a free estimate for your home.",
-    ...(embed === "realwork" ? { robots: { index: false, follow: false } } : {}),
-  };
-}
-
-export default async function Page({ searchParams }: Props): Promise<ReactElement> {
-  // Keep the vendor's configured pathname, while isolating its document and metadata mutations.
-  if ((await searchParams).embed === "realwork") return <RealWorkEmbed />;
+export default function Page(): ReactElement {
   return <div className={styles.shell}>
     <SiteHeader />
     <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }} />
