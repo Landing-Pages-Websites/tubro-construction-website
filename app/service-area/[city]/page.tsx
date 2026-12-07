@@ -32,7 +32,7 @@ export async function generateMetadata({
       : route.citySlug === "kent"
       ? "Home Remodeling Kent | Upfront Pricing | Tubro Construction"
       : route.citySlug === "auburn"
-        ? "Home Remodeling Contractors in Auburn, WA | Tubro Construction"
+        ? "Auburn Remodeling Contractors - Free Estimates in WA"
         : route.citySlug === "puyallup"
           ? "Puyallup Construction and Remodeling | Tubro Construction"
           : route.title;
@@ -43,7 +43,7 @@ export async function generateMetadata({
       : route.citySlug === "kent"
       ? "Home remodeling Kent homeowners can plan with Tubro Construction: kitchens, bathrooms, upfront pricing and a personal project manager. Request a free estimate."
       : route.citySlug === "auburn"
-        ? "Looking for home remodeling contractors in Auburn, WA? Tubro Construction plans kitchens, bathrooms, additions and more with free estimates."
+        ? "Find Auburn remodeling contractors for kitchen, bathroom, and addition projects. Tubro Construction offers upfront pricing; request a free estimate now."
         : route.citySlug === "puyallup"
           ? "Puyallup construction and remodeling from Tubro Construction: kitchens, bathrooms, additions, general contracting, and outdoor living. Request a free estimate."
           : `Plan your ${route.city} home remodel with Tubro Construction. Explore kitchen, bathroom, and renovation services, then request a free estimate.`;
