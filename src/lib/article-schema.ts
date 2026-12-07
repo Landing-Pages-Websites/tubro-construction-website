@@ -33,7 +33,41 @@ const cabinetCostFaqs = [
   },
 ] as const;
 
+const fullHomeRemodelCostFaqs = [
+  {
+    question: "How long does a full home remodel take?",
+    answer: "Most full home remodels take about 4–8 months depending on scope, permitting, material lead times, and how much system work is needed.",
+  },
+  {
+    question: "Is it cheaper to remodel or rebuild a home?",
+    answer: "Remodeling is often cheaper when the structure is in good condition and the project focuses on upgrading interiors. If you are doing major structural changes and full system replacement, the gap can narrow.",
+  },
+  {
+    question: "Can I live in my house during a full remodel?",
+    answer: "Some homeowners do, but living in the home is difficult when kitchens or bathrooms are out of service or when dust and noise are constant. Many choose temporary housing during the heaviest phases.",
+  },
+  {
+    question: "What are the biggest hidden costs in a full remodel?",
+    answer: "Hidden costs often come from electrical or plumbing issues discovered after demolition, water damage, framing repairs, or required code upgrades that weren’t visible before walls were opened.",
+  },
+  {
+    question: "Do permits affect remodel cost?",
+    answer: "Permits usually don’t add a massive dollar amount compared to total remodel cost, but they can affect scheduling and inspections, which influences timelines and labor coordination.",
+  },
+] as const;
+
 export function articleFaqSchema(post: BlogPost): Record<string, unknown> | null {
+  if (post.slug === "how-much-a-full-home-remodel-costs-in-maple-valley-wa") {
+    return {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: fullHomeRemodelCostFaqs.map(({ question, answer }) => ({
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    };
+  }
   if (post.slug !== "how-much-do-kitchen-cabinets-cost") return null;
   return {
     "@context": "https://schema.org",
