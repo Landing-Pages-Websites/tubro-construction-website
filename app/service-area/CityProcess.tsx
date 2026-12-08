@@ -32,9 +32,25 @@ const RENTON_STEPS = [
   },
 ];
 
+const MAPLE_VALLEY_STEPS = [
+  {
+    title: "Start with the way your home works today",
+    body: "Tell us the room or area, what is not working, your goals, and whether you are considering a kitchen, bathroom, addition, painting, or a broader renovation.",
+  },
+  {
+    title: "Review scope, materials, and pricing",
+    body: "We discuss the project details, material preferences, design complexity, size, and site conditions, then provide a free estimate with upfront pricing.",
+  },
+  {
+    title: "Work with an assigned project manager",
+    body: "If you choose to move forward, an assigned project manager coordinates the approved work and remains your point of contact through the project.",
+  },
+];
+
 export function CityProcess({ profile }: { profile: CityProfile }): ReactElement {
   const isRenton = profile.processVariant === "renton";
-  const steps = isRenton ? RENTON_STEPS : STEPS;
+  const isMapleValley = profile.processVariant === "maple-valley";
+  const steps = isRenton ? RENTON_STEPS : isMapleValley ? MAPLE_VALLEY_STEPS : STEPS;
   return (
     <section data-mega-section="how-it-works"
       id="how-it-works"
@@ -56,7 +72,9 @@ export function CityProcess({ profile }: { profile: CityProfile }): ReactElement
         <p>
           {isRenton
             ? "We start by understanding how your Renton home works today, what you want to improve, and which project details matter most. Then we outline scope, pricing, and next steps before work begins."
-            : "A good result starts with a shared understanding of your home, your priorities, and the work ahead."}
+            : isMapleValley
+              ? "Maple Valley projects can involve several decisions, from layout and materials to scope, site conditions, and timing. We start with your priorities, then clarify what the work may involve before you decide how to proceed."
+              : "A good result starts with a shared understanding of your home, your priorities, and the work ahead."}
         </p>
       </div>
       <ol className={styles.steps}>
