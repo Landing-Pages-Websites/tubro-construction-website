@@ -35,7 +35,9 @@ export async function generateMetadata({
         ? "Auburn Remodeling Contractors - Free Estimates in WA"
         : route.citySlug === "puyallup"
           ? "Puyallup Construction and Remodeling | Tubro Construction"
-          : route.title;
+          : route.citySlug === "bonney-lake"
+            ? "Home Remodeling Contractor in Bonney Lake, WA"
+            : route.title;
   const description = route.citySlug === "renton"
     ? "Plan a Renton, WA kitchen, bathroom, addition, or home remodeling project with Tubro Construction. Review the process, upfront pricing, and free estimate path."
     : route.citySlug === "maple-valley"
@@ -46,7 +48,9 @@ export async function generateMetadata({
         ? "Find Auburn remodeling contractors for kitchen, bathroom, and addition projects. Tubro Construction offers upfront pricing; request a free estimate now."
         : route.citySlug === "puyallup"
           ? "Puyallup construction and remodeling from Tubro Construction: kitchens, bathrooms, additions, general contracting, and outdoor living. Request a free estimate."
-          : `Plan your ${route.city} home remodel with Tubro Construction. Explore kitchen, bathroom, and renovation services, then request a free estimate.`;
+          : route.citySlug === "bonney-lake"
+            ? "Plan a Bonney Lake, WA kitchen, bathroom, addition, painting, or home remodeling project with Tubro Construction. Get local guidance and a free estimate."
+            : `Plan your ${route.city} home remodel with Tubro Construction. Explore kitchen, bathroom, and renovation services, then request a free estimate.`;
   return siteMetadata(title, description, route.path);
 }
 
