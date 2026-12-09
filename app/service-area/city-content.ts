@@ -270,11 +270,45 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
   },
   "bonney-lake": {
     intro:
-      "More comfort in the rooms you use. More possibility in the home you have. Start a conversation with Tubro about residential remodeling in Bonney Lake.",
-    planningTitle: "Look at the project from the inside out.",
+      "Planning a Bonney Lake remodel? Tubro Construction helps homeowners think through kitchens, bathrooms, additions, painting, and broader remodeling projects with clear communication, upfront pricing, and a free estimate.",
+    planningTitle: "Plan the project around your Bonney Lake home.",
     planningBody:
-      "Include the interior rooms or outdoor areas you are thinking about for your Bonney Lake home. The team will review the project type and scope before discussing the next step.",
+      "Start with the space you want to change, what is not working today, and what you want the finished project to do better. For a kitchen or bathroom, share the layout and daily-use priorities. For an addition, painting project, or broader general-contracting scope, tell us what needs to connect and how you want the work to function. You do not need a finished design to request an estimate; Tubro will review your property and project details before discussing fit and next steps.",
     photos: ["deck", "shaker", "bright", "bath"],
+    servicesIntro:
+      "Explore Bonney Lake remodeling services below. Whether you are planning one room, an addition, painting, or a broader general-contracting project, send an estimate request with your property location and priorities so Tubro can review the scope and confirm the next step.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, storage, and finishes around how your Bonney Lake household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a bathroom remodel, tub-to-shower conversion, tile, fixture upgrades, or layout changes for your Bonney Lake home.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "Explore an addition or home renovation when you need more room, better flow, or a different way to use your existing footprint.",
+        href: "/home-additions",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Refresh interior or exterior surfaces with a plan for prep, materials, and a finish that fits your property.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Discuss a custom home or outdoor-living project with a team that can help you think through design, materials, and construction scope.",
+        href: "/custom-home-services",
+      },
+      {
+        title: "General contracting",
+        body: "Coordinate a broader remodeling project when the work includes more than one room or service.",
+        href: "/general-contractor",
+      },
+    ],
   },
   buckley: {
     intro:
