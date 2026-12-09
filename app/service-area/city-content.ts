@@ -233,8 +233,37 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
       "Refresh the spaces you live in every day. Tubro helps Issaquah homeowners discuss residential remodeling and painting, with a clear scope and a free estimate to get started.",
     planningTitle: "Consider the layout and the finish.",
     planningBody:
-      "For your Issaquah project, tell us whether you want to change how a room works, refresh its surfaces, or do both. Include any interior or exterior painting you would like to discuss.",
+      "For your Issaquah project, tell us whether you want to change how a room works, refresh its surfaces, or do both. Share the layout, materials, finishes, and other design choices you are considering. Tubro can review how those choices affect the scope, then prepare a free estimate with upfront pricing and no hidden fees.",
     photos: ["shaker", "dark", "island", "deck"],
+    servicesIntro:
+      "Start with the part of your Issaquah home you want to change. Explore the services below, then send an estimate request so Tubro can review your property, project details, and desired outcome.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, flooring, tile, plumbing, lighting, and storage around how your Issaquah household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a full bathroom remodel, tub-to-shower conversion, tile, fixture upgrades, or layout changes for your Issaquah home.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "Explore an addition or home renovation when you need more room, better flow, or a different way to use your existing footprint.",
+        href: "/general-contractor",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Refresh interior or exterior surfaces with a plan for prep, materials, and a finish that fits your property.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Discuss a custom home or outdoor-living project with a team that can help you think through design, materials, and construction scope.",
+        href: "/custom-home-services",
+      },
+    ],
   },
   bellevue: {
     intro:
