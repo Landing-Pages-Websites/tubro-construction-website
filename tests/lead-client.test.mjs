@@ -9,7 +9,7 @@ function client({ captchaFails = false, serverFails = false, deliveryFails = fal
   const fetch = async (url, options) => {
     assert.equal(url, "/api/lead");
     const body = options.body && JSON.parse(options.body);
-    requests.push({ method: options.method || "GET", body });
+    requests.push({ method: options.method || "GET", headers: options.headers, body });
     assert.ok(body, "the client never fetches a proof-of-work challenge");
     if (serverFails && body.captchaToken) return Response.json({ code: "verification_failed", error: "Failed CAPTCHA" }, { status: 403 });
     if (deliveryFails) return Response.json({ error: "Delivery unavailable" }, { status: 502 });
@@ -30,7 +30,8 @@ test("client sends the minted reCAPTCHA token with the form and tracking fields"
   await api.postLead("schedule_estimate", fields, "/schedule-an-estimate");
   assert.equal(requests.length, 1);
   const sent = requests[0].body;
-  assert.equal(sent.page_url, "https://site.test/contact");
+  assert.equal(requests[0].headers["X-Form-Page"], "https://site.test/contact");
+  assert.equal("page_url" in sent, false);
   assert.equal(sent.captchaToken, "real-client-token");
   assert.equal("powNonce" in sent, false);
   assert.equal(sent.form_data.email, fields.email);

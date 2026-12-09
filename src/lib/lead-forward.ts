@@ -16,13 +16,16 @@ async function readResult(response: Response): Promise<SubmitResult> {
   }
 }
 
-function submissionPage(body: LeadPayload, request: Request): string | undefined {
+function submissionPage(request: Request): string | undefined {
   const origin = new URL(request.url).origin;
-  for (const value of [body.page_url, request.headers.get("referer")]) {
+  for (const value of [request.headers.get("x-form-page"), request.headers.get("referer")]) {
     if (typeof value !== "string") continue;
     try {
       const url = new URL(value);
-      if (url.origin === origin && !url.username && !url.password) return origin + url.pathname;
+      if ((url.protocol === "https:" || url.protocol === "http:") &&
+          url.origin === origin && !url.username && !url.password) {
+        return origin + url.pathname;
+      }
     } catch {
       // Page context is optional for older clients.
     }
@@ -32,7 +35,7 @@ function submissionPage(body: LeadPayload, request: Request): string | undefined
 
 /** One delivery attempt: an ambiguous transport failure is never retried, so a lead is never sent twice. */
 export async function forwardLead(body: LeadPayload, request: Request): Promise<SubmitResult> {
-  const payload = { ...upstreamPayload(body), page_url: submissionPage(body, request), user_agent: request.headers.get("user-agent") || undefined };
+  const payload = { ...upstreamPayload(body), page_url: submissionPage(request), user_agent: request.headers.get("user-agent") || undefined };
   let response: Response;
   try {
     response = await fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload), signal: AbortSignal.timeout(FORWARD_TIMEOUT_MS) });

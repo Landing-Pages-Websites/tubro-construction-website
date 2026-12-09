@@ -36,13 +36,15 @@ test("actual handler accepts sanctioned sentinel, fixes identity and sends canon
 test("forwards the submitting page and browser agent and ignores foreign source URLs", async () => {
   const { post, requests } = boundary();
   const page = `https://${previewHost}/contact`;
-  await post({ ...valid, page_url: page + "?private=value#form" }, previewHost, { "user-agent": "visitor-browser" });
+  await post(valid, previewHost, { "X-Form-Page": page + "?private=value#form", "user-agent": "visitor-browser" });
   assert.equal(requests[0].body.page_url, page);
   assert.equal(requests[0].body.user_agent, "visitor-browser");
-  await post({ ...valid, page_url: "https://other.test/" }, previewHost, { referer: page });
+  await post(valid, previewHost, { "X-Form-Page": "https://other.test/", referer: page });
   assert.equal(requests[1].body.page_url, page);
   await post(valid, previewHost, { referer: "https://other.test/" });
   assert.equal(requests[2].body.page_url, undefined);
+  await post(valid, previewHost, { "X-Form-Page": "blob:" + page, referer: page });
+  assert.equal(requests[3].body.page_url, page);
 });
 
 test("actual handler rejects malformed, oversized, invalid, spoofed field and cross-origin requests before forwarding", async () => {
