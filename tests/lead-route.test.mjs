@@ -33,6 +33,18 @@ test("actual handler accepts sanctioned sentinel, fixes identity and sends canon
   assert.equal("captchaToken" in requests[0].body, false);
 });
 
+test("forwards the submitting page and browser agent and ignores foreign source URLs", async () => {
+  const { post, requests } = boundary();
+  const page = `https://${previewHost}/contact`;
+  await post({ ...valid, page_url: page + "?private=value#form" }, previewHost, { "user-agent": "visitor-browser" });
+  assert.equal(requests[0].body.page_url, page);
+  assert.equal(requests[0].body.user_agent, "visitor-browser");
+  await post({ ...valid, page_url: "https://other.test/" }, previewHost, { referer: page });
+  assert.equal(requests[1].body.page_url, page);
+  await post(valid, previewHost, { referer: "https://other.test/" });
+  assert.equal(requests[2].body.page_url, undefined);
+});
+
 test("actual handler rejects malformed, oversized, invalid, spoofed field and cross-origin requests before forwarding", async () => {
   const { post, requests } = boundary();
   for (const body of ["{", "null", "[]", '"string"', "x".repeat(25000)]) assert.equal((await post(body)).status, 400);

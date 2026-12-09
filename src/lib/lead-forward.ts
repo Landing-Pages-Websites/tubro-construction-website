@@ -16,11 +16,26 @@ async function readResult(response: Response): Promise<SubmitResult> {
   }
 }
 
+function submissionPage(body: LeadPayload, request: Request): string | undefined {
+  const origin = new URL(request.url).origin;
+  for (const value of [body.page_url, request.headers.get("referer")]) {
+    if (typeof value !== "string") continue;
+    try {
+      const url = new URL(value);
+      if (url.origin === origin && !url.username && !url.password) return origin + url.pathname;
+    } catch {
+      // Page context is optional for older clients.
+    }
+  }
+  return undefined;
+}
+
 /** One delivery attempt: an ambiguous transport failure is never retried, so a lead is never sent twice. */
-export async function forwardLead(body: LeadPayload): Promise<SubmitResult> {
+export async function forwardLead(body: LeadPayload, request: Request): Promise<SubmitResult> {
+  const payload = { ...upstreamPayload(body), page_url: submissionPage(body, request), user_agent: request.headers.get("user-agent") || undefined };
   let response: Response;
   try {
-    response = await fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(upstreamPayload(body)), signal: AbortSignal.timeout(FORWARD_TIMEOUT_MS) });
+    response = await fetch(ENDPOINT, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload), signal: AbortSignal.timeout(FORWARD_TIMEOUT_MS) });
   } catch {
     throw new Error("The office connection is unavailable. Please retry or call 253-216-2633.");
   }

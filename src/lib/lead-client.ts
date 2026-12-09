@@ -24,7 +24,7 @@ async function send(payload: Record<string, unknown>, token: string): Promise<{ 
 export async function postLead(formKey: string, fields: LeadFields, pageVariant: string): Promise<LeadResult> {
   try {
     const { website = "", ...formFields } = fields;
-    const payload = { form_key: formKey, form_data: { ...formFields, pageVariant, ...leadAttribution() }, website };
+    const payload = { page_url: window.location.origin + window.location.pathname, form_key: formKey, form_data: { ...formFields, pageVariant, ...leadAttribution() }, website };
     const outcome = await send(payload, await captchaToken());
     if (!outcome.response.ok || outcome.result.ok !== true) throw new Error(outcome.result.error || "We couldn't send your request. Please try again.");
     return outcome.result;

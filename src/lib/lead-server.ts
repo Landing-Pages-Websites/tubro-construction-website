@@ -14,7 +14,7 @@ const NO_CONSENT_KEYS = new Set(["homepage_estimate", "estimate_bathroom_remodel
 const FORM_SLUGS = new Set(["about-us", "bathroom-remodeling", "careers", "contact", "general-contractor", "custom-home-services", "schedule-an-estimate"]);
 const FORM_KEYS = new Set(["homepage_estimate", HANDYMAN_FORM_KEY, ...[...SITE_ROUTES, ...ADDED_CITY_ROUTES].filter((route) => FORM_SLUGS.has(route.slug) || route.path.startsWith("/service-area/")).map((route) => formKeyForSlug(route.slug))]);
 /** powIssuedAt/powNonce are still accepted from pages cached before the proof-of-work fallback was retired, so they get the same 403 as any unverified post. */
-const PAYLOAD_KEYS = new Set(["form_key", "form_data", "captchaToken", "powIssuedAt", "powNonce", "website", "customer_id", "site_id", "source_provider"]);
+const PAYLOAD_KEYS = new Set(["form_key", "form_data", "page_url", "captchaToken", "powIssuedAt", "powNonce", "website", "customer_id", "site_id", "source_provider"]);
 const FIELD_KEYS = ["name", "email", "phone", "projectDetails", "projectType", "projectCity", "consent", "resumeFileName", "pageVariant", "utmSource", "utmMedium", "utmCampaign", "utmTerm", "utmContent", "utmPlatform", "gclid", "fbclid", "fbc"];
 
 function projectTypesFor(formKey: string): readonly string[] {

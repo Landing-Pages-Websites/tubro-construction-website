@@ -20,7 +20,7 @@ function client({ captchaFails = false, serverFails = false, deliveryFails = fal
   };
   const store = new Map();
   const sessionStorage = { getItem: (key) => store.get(key) ?? null, setItem: (key, value) => store.set(key, String(value)) };
-  const window = { location: { search: "?utm_source=local-test&utm_campaign=repair&gclid=local-click" }, sessionStorage };
+  const window = { location: { origin: "https://site.test", pathname: "/contact", search: "?utm_source=local-test&utm_campaign=repair&gclid=local-click" }, sessionStorage };
   const document = { cookie: "" };
   return { api: loadModule("src/lib/lead-client.ts", { fetch, window, document, URLSearchParams, moduleMocks }), requests, window, document };
 }
@@ -30,6 +30,7 @@ test("client sends the minted reCAPTCHA token with the form and tracking fields"
   await api.postLead("schedule_estimate", fields, "/schedule-an-estimate");
   assert.equal(requests.length, 1);
   const sent = requests[0].body;
+  assert.equal(sent.page_url, "https://site.test/contact");
   assert.equal(sent.captchaToken, "real-client-token");
   assert.equal("powNonce" in sent, false);
   assert.equal(sent.form_data.email, fields.email);
