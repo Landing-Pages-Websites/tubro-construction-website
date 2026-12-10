@@ -4,6 +4,7 @@ import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { BRAND, WORK } from "@/lib/content";
 import { IMAGES } from "@/lib/images";
 import { GoogleReviewsFeed } from "@/components/variant-a/GoogleReviewsFeed";
+import { HomeownerLetterQuote } from "@/components/variant-a/HomeownerLetterQuote";
 
 const PROJECT_PHOTOS = [IMAGES.workKitchen, IMAGES.workBathroomLight, IMAGES.workBathroomDark] as const;
 
@@ -24,6 +25,7 @@ export function GalleryA(): ReactElement {
           <a className="a-project-gallery-link" href="/recent-projects#project-gallery">Explore more Tubro projects <ArrowRight aria-hidden="true" /></a>
           <a className="a-project-gallery-link" href={BRAND.mapsHref} rel="noopener noreferrer">Read homeowner reviews on Google <ArrowUpRight aria-hidden="true" /></a>
         </div>
+        <HomeownerLetterQuote />
         <Suspense fallback={null}>
           <GoogleReviewsFeed />
         </Suspense>
