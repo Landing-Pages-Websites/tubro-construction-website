@@ -15,7 +15,17 @@ async function captchaToken(): Promise<string> {
 
 async function send(payload: Record<string, unknown>, token: string): Promise<{ response: Response; result: LeadResult }> {
   try {
-    const response = await fetch("/api/lead", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...payload, captchaToken: token }), signal: AbortSignal.timeout(POST_TIMEOUT_MS) });
+    // Cached clients can post to a different deployment. Older routes ignore this
+    // optional header but reject unknown keys in the lead body.
+    const response = await fetch("/api/lead", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-Form-Page": window.location.origin + window.location.pathname,
+      },
+      body: JSON.stringify({ ...payload, captchaToken: token }),
+      signal: AbortSignal.timeout(POST_TIMEOUT_MS),
+    });
     return { response, result: await response.json() as LeadResult };
   } catch { throw new Error("We couldn't confirm delivery. Please retry or contact our office."); }
 }

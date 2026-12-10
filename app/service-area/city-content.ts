@@ -60,17 +60,48 @@ export interface CityProfile {
   heroCtaLabel?: string;
   servicesIntroVariant?: "contractor" | "kitchen";
   additionsHref?: string;
-  processVariant?: "renton";
+  processVariant?: "renton" | "maple-valley";
 }
 
 export const CITY_PROFILES: Record<string, CityProfile> = {
   "maple-valley": {
     intro:
-      "From a kitchen that brings everyone together to an addition that gives you room to grow, Tubro helps Maple Valley homeowners plan their next chapter at home.",
-    planningTitle: "One room, or a bigger possibility?",
+      "Planning a Maple Valley remodel? Tubro Construction helps homeowners think through kitchens, bathrooms, additions, painting, and custom homes with clear communication, upfront pricing, and a free estimate.",
+    planningTitle: "Plan the project around your Maple Valley home.",
     planningBody:
-      "Tell us whether you are updating a kitchen or bath, considering an addition, or planning a custom home. We can also discuss renovation and painting as part of your Maple Valley project.",
+      "Whether you are changing one room or coordinating a larger remodel, start with what you want the space to do better. Tubro can discuss kitchens, bathrooms, additions, painting, custom homes, and outdoor living, then help you understand the next step.",
     photos: ["island", "bath", "bright", "deck"],
+    heroCtaLabel: "Request a Free Estimate",
+    servicesIntro:
+      "Maple Valley homeowners can start with one room or a broader plan. Explore the services below, then send an estimate request so Tubro can review your property, project details, and desired outcome.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, flooring, tile, plumbing, lighting, and storage around how your Maple Valley household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a full bathroom remodel, tub-to-shower conversion, tile, fixture upgrades, or layout changes for your Maple Valley home.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "Explore an addition or home renovation when you need more room, better flow, or a different way to use your existing footprint.",
+        href: "/home-additions",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Refresh interior or exterior surfaces with a plan for prep, materials, and a finish that fits your property.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Discuss a custom home or outdoor-living project with a team that can help you think through design, materials, and construction scope.",
+        href: "/custom-home-services",
+      },
+    ],
+    processVariant: "maple-valley",
   },
   tacoma: {
     intro:
@@ -202,8 +233,37 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
       "Refresh the spaces you live in every day. Tubro helps Issaquah homeowners discuss residential remodeling and painting, with a clear scope and a free estimate to get started.",
     planningTitle: "Consider the layout and the finish.",
     planningBody:
-      "For your Issaquah project, tell us whether you want to change how a room works, refresh its surfaces, or do both. Include any interior or exterior painting you would like to discuss.",
+      "For your Issaquah project, tell us whether you want to change how a room works, refresh its surfaces, or do both. Share the layout, materials, finishes, and other design choices you are considering. Tubro can review how those choices affect the scope, then prepare a free estimate with upfront pricing and no hidden fees.",
     photos: ["shaker", "dark", "island", "deck"],
+    servicesIntro:
+      "Start with the part of your Issaquah home you want to change. Explore the services below, then send an estimate request so Tubro can review your property, project details, and desired outcome.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, flooring, tile, plumbing, lighting, and storage around how your Issaquah household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a full bathroom remodel, tub-to-shower conversion, tile, fixture upgrades, or layout changes for your Issaquah home.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "Explore an addition or home renovation when you need more room, better flow, or a different way to use your existing footprint.",
+        href: "/general-contractor",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Refresh interior or exterior surfaces with a plan for prep, materials, and a finish that fits your property.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Discuss a custom home or outdoor-living project with a team that can help you think through design, materials, and construction scope.",
+        href: "/custom-home-services",
+      },
+    ],
   },
   bellevue: {
     intro:
@@ -239,11 +299,45 @@ export const CITY_PROFILES: Record<string, CityProfile> = {
   },
   "bonney-lake": {
     intro:
-      "More comfort in the rooms you use. More possibility in the home you have. Start a conversation with Tubro about residential remodeling in Bonney Lake.",
-    planningTitle: "Look at the project from the inside out.",
+      "Planning a Bonney Lake remodel? Tubro Construction helps homeowners think through kitchens, bathrooms, additions, painting, and broader remodeling projects with clear communication, upfront pricing, and a free estimate.",
+    planningTitle: "Plan the project around your Bonney Lake home.",
     planningBody:
-      "Include the interior rooms or outdoor areas you are thinking about for your Bonney Lake home. The team will review the project type and scope before discussing the next step.",
+      "Start with the space you want to change, what is not working today, and what you want the finished project to do better. For a kitchen or bathroom, share the layout and daily-use priorities. For an addition, painting project, or broader general-contracting scope, tell us what needs to connect and how you want the work to function. You do not need a finished design to request an estimate; Tubro will review your property and project details before discussing fit and next steps.",
     photos: ["deck", "shaker", "bright", "bath"],
+    servicesIntro:
+      "Explore Bonney Lake remodeling services below. Whether you are planning one room, an addition, painting, or a broader general-contracting project, send an estimate request with your property location and priorities so Tubro can review the scope and confirm the next step.",
+    serviceCards: [
+      {
+        title: "Kitchen remodeling",
+        body: "Plan layouts, cabinetry, countertops, storage, and finishes around how your Bonney Lake household uses the kitchen.",
+        href: "/kitchen-remodeling",
+      },
+      {
+        title: "Bathroom remodeling",
+        body: "Discuss a bathroom remodel, tub-to-shower conversion, tile, fixture upgrades, or layout changes for your Bonney Lake home.",
+        href: "/bathroom-remodeling",
+      },
+      {
+        title: "Additions & home renovations",
+        body: "Explore an addition or home renovation when you need more room, better flow, or a different way to use your existing footprint.",
+        href: "/home-additions",
+      },
+      {
+        title: "Interior & exterior painting",
+        body: "Refresh interior or exterior surfaces with a plan for prep, materials, and a finish that fits your property.",
+        href: "/interior-exterior-painting",
+      },
+      {
+        title: "Custom homes & outdoor living",
+        body: "Discuss a custom home or outdoor-living project with a team that can help you think through design, materials, and construction scope.",
+        href: "/custom-home-services",
+      },
+      {
+        title: "General contracting",
+        body: "Coordinate a broader remodeling project when the work includes more than one room or service.",
+        href: "/general-contractor",
+      },
+    ],
   },
   buckley: {
     intro:

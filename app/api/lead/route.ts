@@ -24,6 +24,6 @@ export async function POST(request: Request): Promise<NextResponse> {
   const errors = payloadErrors(body);
   if (Object.keys(errors).length) return NextResponse.json({ error: "Please check the highlighted fields.", errors }, { status: 422 });
   if (!await authorizeLead(body, new URL(request.url).hostname.toLowerCase())) return verificationFailed();
-  try { return NextResponse.json(await forwardLead(body)); }
+  try { return NextResponse.json(await forwardLead(body, request)); }
   catch { return NextResponse.json({ error: "We couldn't confirm delivery. Please try again or call 253-216-2633." }, { status: 502 }); }
 }

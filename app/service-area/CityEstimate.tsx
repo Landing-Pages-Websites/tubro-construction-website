@@ -22,8 +22,9 @@ export function CityEstimate({ route }: { route: CityRoute }): ReactElement {
           work better for you.
         </h2>
         <p>
-          Tell us what you’re planning. We’ll review your request and help you
-          take the next step.
+          {route.citySlug === "maple-valley"
+            ? "Tell us what you’re planning for your Maple Valley home. We’ll review your request and help you understand the next step."
+            : <>Tell us what you’re planning. We’ll review your request and help you take the next step.</>}
         </p>
         <div className={styles.contactDetails}>
           <p>Prefer to talk it through?</p>
@@ -50,7 +51,7 @@ export function CityEstimate({ route }: { route: CityRoute }): ReactElement {
           pagePath={route.path}
           options={[...PROJECT_TYPES]}
           submitLabel={
-            route.citySlug === "kent"
+            route.citySlug === "kent" || route.citySlug === "maple-valley"
               ? "Request Your Free Estimate"
               : route.citySlug === "auburn" || route.citySlug === "renton" || route.citySlug === "puyallup"
                 ? "Send Estimate Request"
