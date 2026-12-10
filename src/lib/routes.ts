@@ -151,6 +151,7 @@ export const NAV_COMPANY = [
 ] as const;
 
 export const NAV_FOOTER_EXTRA = [
+  { href: "/testimonials", label: "Testimonials" },
   { href: "/careers", label: "Careers" },
   { href: "/schedule-an-estimate", label: "Book Your Free Estimate" },
   { href: "/privacy", label: "Privacy Policy" },
