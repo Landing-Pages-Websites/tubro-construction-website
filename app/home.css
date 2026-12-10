@@ -228,9 +228,34 @@
 .a-project-booking h3 { font-size:clamp(25px,2.7vw,36px); font-weight:600; line-height:1.2; }
 .a-project-booking p { margin-top:14px; font-size:17px; line-height:1.7; }
 .variant-a .a-project-booking .a-button { flex-shrink:0; font-size:20px; }
+/* Live Google reviews (renders only when the Places key is configured). */
+.a-reviews { margin-top:40px; padding-top:32px; border-top:1px solid #ffffff40; }
+.a-reviews-head { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:8px 32px; }
+.a-reviews-head h3 { font-size:clamp(25px,2.7vw,36px); font-weight:600; line-height:1.2; letter-spacing:-.02em; }
+.a-reviews-score { font-size:17px; line-height:1.6; }
+.a-reviews-score strong { color:#fff; font-weight:700; }
+.a-reviews-list { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px; margin:24px 0 0; padding:0; list-style:none; }
+.a-review { display:flex; flex-direction:column; gap:12px; min-width:0; padding:24px; background:#ffffff0d; border-top:3px solid var(--a-green); }
+.a-review-author { display:flex; align-items:center; gap:12px; font-weight:600; }
+.a-review-author img { width:40px; height:40px; border-radius:50%; }
+.a-review-author a, .a-review-source { text-decoration:underline; text-underline-offset:4px; }
+.a-review-author a:hover, .a-review-source:hover { color:#ffffffcc; }
+.a-review-meta { display:flex; flex-wrap:wrap; align-items:center; gap:4px 12px; font-size:14px; color:#ffffffb3; }
+.a-review-stars { display:inline-flex; gap:2px; }
+.a-review-stars svg { width:16px; height:16px; color:#ffffff40; }
+.a-review-stars svg[data-filled] { color:#f4b400; fill:currentColor; }
+.a-review blockquote { margin:0; font-size:16px; line-height:1.65; white-space:pre-line; overflow-wrap:anywhere; display:-webkit-box; -webkit-line-clamp:8; -webkit-box-orient:vertical; overflow:hidden; }
+.a-review-source { margin-top:auto; font-size:14px; }
+.a-reviews-foot { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px 32px; margin-top:8px; }
+.a-reviews-attribution { display:flex; flex-wrap:wrap; align-items:center; gap:8px 16px; font-size:13px; color:#ffffffb3; }
+.a-reviews-attribution img { height:18px; width:auto; }
+.a-reviews-attribution a { text-decoration:underline; text-underline-offset:3px; }
+.a-review a:focus-visible, .a-reviews-attribution a:focus-visible { outline:2px solid var(--a-green); outline-offset:3px; }
 @media(max-width:767px) {
   .a-project-proof { padding-inline:20px; }
   .a-project-photos { grid-template-columns:1fr; }
+  .a-review { padding:20px; }
+  .a-reviews-foot { flex-direction:column; align-items:flex-start; }
   .a-project-booking { flex-direction:column; align-items:flex-start; gap:24px; }
   .a-process-reassurance { margin-top:32px; }
 }
